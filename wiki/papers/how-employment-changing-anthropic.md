@@ -59,3 +59,4 @@ This is one of the most empirically rigorous labor-economics studies of AI's org
 - [[automation-augmentation-employment-divide]] — the junior-technical-hiring decline alongside non-technical productivity gains bears directly on where this concept's automation/augmentation boundary currently sits within a heavily AI-adopting firm.
 - [[genai-divide-enterprise-learning-gap]] — compares: this paper documents a frontier lab's own internal case of converting AI pilots into measured, durable organizational value, a useful positive-case contrast to that concept's broader account of enterprise AI-adoption failure.
 - [[maxim-massenkoff]]
+- [[working-ai]]

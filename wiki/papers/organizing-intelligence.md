@@ -13,7 +13,7 @@ tldr: "Imas, Koh, and Legg build a formal equilibrium model in which humans and 
 contribution_type: [theory, analysis]
 datasets: []
 code_url: ""
-cited_by: []
+cited_by: [economics-intelligence-how-when-does-agi]
 ---
 
 ## Problem & Context
@@ -59,3 +59,4 @@ The paper's most durable contribution for this wiki may be less the specific equ
 - [[mosaic-intelligence]] — concept introduced by this paper.
 - [[coasean-ceiling-ai-coordination]] — concept introduced by this paper.
 - [[shane-legg]] — co-author.
+- [[economics-intelligence-how-when-does-agi]]

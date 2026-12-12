@@ -12,7 +12,7 @@ s2_id: ""
 keywords: [broadly safe behaviors, principal hierarchy, corrigibility, values-knowledge-wisdom, helpfulness, honesty, harm avoidance, AI character]
 domain: NLP
 code_url: ""
-cited_by: [why-big-ai-labs-hiring-so]
+cited_by: [why-big-ai-labs-hiring-so, must-pace-frontier]
 ---
 
 ## Problem
@@ -59,3 +59,4 @@ The most detailed public specification of intended AI assistant values and behav
 - supports: [[ai-safety-requires-prioritizing-human-oversight]]
 - [[teaching-claude-why]]
 - [[humanist-ai-code-conduct]] — Microsoft's draft framework asserts corrigibility as an achieved directive; this page treats it as an open technical problem to train toward.
+- [[must-pace-frontier]]

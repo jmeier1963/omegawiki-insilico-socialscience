@@ -12,7 +12,7 @@ s2_id: ""
 keywords: [computational reliabilism, epistemic opacity, simulations, trust, verification, process reliabilism]
 domain: "general"
 code_url: ""
-cited_by: []
+cited_by: [epistemology-artificial-intelligence]
 ---
 
 ## Problem
@@ -63,3 +63,5 @@ An important middle ground between "opacity is always bad" (pessimism) and "opac
 - [[sullivan-understanding-machine-learning-models]]
 - [[humphreys-extending-ourselves]]
 - [[humphreys-philosophical-novelty-simulation]]
+- [[epistemic-opacity]]
+- [[computational-reliabilism]]

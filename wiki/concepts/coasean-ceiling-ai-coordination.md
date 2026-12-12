@@ -4,10 +4,10 @@ aliases: ["Coasean ceiling", "supercooperative AI", "AI coordination phase trans
 tags: [ai-economics, firm-theory, organizational-economics, market-structure, general-equilibrium]
 maturity: emerging
 definition: "The firm-size limit implied by Coase's theory of the firm — that finite managerial attention and coordination costs bound optimal organization size — reframed in a model of AI-staffed firms as a coordination capability threshold: below it, firms (human or AI) face an interior optimal size that grows with coordination ability; above it ('supercooperative'), output per worker rises without bound in firm size, and the equilibrium market structure undergoes a sharp phase transition from many small firms to concentration in one or a few giant firms."
-key_papers: [organizing-intelligence]
+key_papers: [organizing-intelligence, economics-intelligence-how-when-does-agi]
 first_introduced: "2026"
 date_updated: 2026-11-02
-related_concepts: [mosaic-intelligence, firm-level-ai-complementarities]
+related_concepts: [mosaic-intelligence, firm-level-ai-complementarities, ai-value-capture]
 ---
 
 ## Definition

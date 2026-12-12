@@ -12,7 +12,7 @@ s2_id: ""
 keywords: [AI scenario, adversarial misalignment, OpenBrain, AI race, superintelligence, power seizure, 2027 forecast]
 domain: NLP
 code_url: ""
-cited_by: [ai-agents-conduct-open-ended-ai, what-if-automating-ai-triggers-intelligence]
+cited_by: [ai-agents-conduct-open-ended-ai, what-if-automating-ai-triggers-intelligence, quickly-there-no-time]
 ---
 
 ## Problem
@@ -61,3 +61,4 @@ The most detailed and widely discussed specific AI catastrophe scenario as of 20
 - [[preparing-age-ai-living-outlook-decision]] — comparable 2026 institutional capability forecast; worth a side-by-side probability comparison.
 - [[ai-2040-plan-deal]] — direct sequel by the same team; revises this paper's default timeline and offers Plan A as the positive counterpart to AI 2027's two catastrophe branches.
 - same_problem_as (reverse): [[democracy-machine-birth-digital-age-warnings]]
+- [[quickly-there-no-time]]

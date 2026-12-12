@@ -96,3 +96,5 @@ This is the most institutionally weighty statement of the intelligence-explosion
 - [[international-ai-safety-report-2026]]
 - [[ai-2040-plan-deal]]
 - [[ai-2027-scenario]]
+- [[december-2026-ai-risk-update]]
+- [[avalanche-hit-math-coming-ai-development]]

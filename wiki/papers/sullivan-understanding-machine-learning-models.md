@@ -12,7 +12,7 @@ s2_id: ""
 keywords: [scientific understanding, ML models, linking assumptions, opacity, Emily Sullivan, BJPS]
 domain: "general"
 code_url: ""
-cited_by: []
+cited_by: [epistemology-artificial-intelligence]
 ---
 
 ## Problem
@@ -61,3 +61,4 @@ The most influential recent philosophical treatment of AI and scientific underst
 - [[boge-two-dimensions-opacity-deep-learning]]
 - [[beisbart-opacity-computer-simulations]]
 - [[jumper-alphafold-protein-structure]]
+- [[ai-mediated-scientific-understanding]]

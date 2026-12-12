@@ -63,3 +63,4 @@ This is one of the more operationally concrete AI-safety disclosures in this wik
 - [[when-ai-builds-itself]] — compares: both are first-party frontier-lab disclosures about securing and accelerating internal AI R&D infrastructure, from Anthropic and OpenAI respectively.
 - [[frontier-ai-compute-governance]] — uses: the "no live internet access during training" policy is a concrete, voluntarily-adopted capability restriction analogous to the compute-threshold-style governance mechanisms this concept catalogues.
 - [[openai]]
+- [[ai-safety-wait]]

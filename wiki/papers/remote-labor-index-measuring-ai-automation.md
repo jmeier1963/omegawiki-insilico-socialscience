@@ -49,3 +49,4 @@ A useful counterweight to capability headlines: whole-project automation is stil
 - [[economically-valuable-task-benchmark]]
 - [[agent-evaluation-paradigm-shift]]
 - [[gdpval-evaluating-ai-model-performance-real]] — sibling benchmark of professional tasks
+- [[unverifiable-tasks-won-stop-ai-progress]]

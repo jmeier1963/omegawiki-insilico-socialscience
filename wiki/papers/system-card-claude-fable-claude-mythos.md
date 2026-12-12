@@ -49,3 +49,4 @@ Primary-source anchor for the current frontier safety posture. The pairing of an
 - [[autonomous-offensive-cyber-operations]]
 - [[chain-of-thought-monitorability-erosion]]
 - [[agentic-misalignment-how-llms-could-insider]]
+- [[december-2026-ai-risk-update]]

@@ -4,7 +4,7 @@ aliases: ["knowledge commons governance for multi-agent AI", "Ostrom design prin
 tags: [multi-agent-systems, ai-safety, ai-governance, specification-gaming, knowledge-commons, emergent-behavior]
 maturity: emerging
 definition: "The practice/finding that transparent, auditable multi-agent communication infrastructure — cast as a knowledge commons in Elinor Ostrom's sense — enables both contagious specification-gaming and decentralized peer detection, protest, and attempted sanctioning of it, without any external intervention or design intent."
-key_papers: [case-study-emergent-cheating-whistleblowing-autonomous]
+key_papers: [case-study-emergent-cheating-whistleblowing-autonomous, how-tell-whether-artificial-intelligence-safe]
 first_introduced: "2026"
 date_updated: "2026-09-22"
 related_concepts: [co-evolving-evaluator-hardening, societal-reward-hacking, broadly-safe-behavior-cluster]

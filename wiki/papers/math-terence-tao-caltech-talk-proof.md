@@ -54,3 +54,4 @@ This is a rare piece in the wiki's [[ai-mathematical-discovery]] cluster written
 - [[experimental-mathematics-population-surveys]] — concept introduced by this talk.
 - [[llm-capability-funnel]] — shares the reporting-bias / visible-success-vs-invisible-failure mechanism, applied here within mathematics specifically.
 - [[terence-tao]] — speaker.
+- [[avalanche-hit-math-coming-ai-development]]

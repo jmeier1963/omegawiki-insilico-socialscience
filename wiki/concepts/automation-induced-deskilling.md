@@ -4,7 +4,7 @@ aliases: ["deskilling", "skill erosion", "ironies of automation", "automation co
 tags: [deskilling, human-oversight, automation, human-factors, clinical-ai, competence-erosion]
 maturity: active
 definition: "The measured decline in a practitioner's unassisted performance following routine use of an automated aid, in which the aid absorbs the routine cases and the practitioner's calibration decays on precisely the judgments that matter when the aid is absent."
-key_papers: [wissenschaft-im-zeitalter-ihrer-technischen-reproduzierbarkeit, intellektuelle-souver-nit-empfehlungen-die-hochschulbildung, calculator-analogy-epistemic-virtues-using-llms, endoscopist-deskilling-risk-after-exposure-artificial, kosmyna-brain-chatgpt-cognitive-debt, bastani-generative-ai-harm-learning]
+key_papers: [wissenschaft-im-zeitalter-ihrer-technischen-reproduzierbarkeit, intellektuelle-souver-nit-empfehlungen-die-hochschulbildung, calculator-analogy-epistemic-virtues-using-llms, endoscopist-deskilling-risk-after-exposure-artificial, kosmyna-brain-chatgpt-cognitive-debt, bastani-generative-ai-harm-learning, epistemology-artificial-intelligence]
 first_introduced: "1983"
 date_updated: 2026-08-22
 related_concepts: [codifier-curse, verification-bandwidth, gradual-disempowerment]

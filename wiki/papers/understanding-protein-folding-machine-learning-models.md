@@ -72,3 +72,4 @@ That reframing has a sting in it. If explanatory understanding depends on a huma
 - [[alvarado-explaining-epistemic-opacity]]
 - [[de-regt-understanding-scientific-understanding]]
 - [[degrave-tokamak-plasma-deep-rl]]
+- [[ai-mediated-scientific-understanding]]

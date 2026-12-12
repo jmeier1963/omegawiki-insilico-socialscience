@@ -19,8 +19,11 @@ date_updated: 2026-06-20
 
 ## Recent work
 
+- [[december-2026-ai-risk-update]] — Anthropic risk update citing his argument that "full RSI" would be "dangerous and ill-advised"
 - [[policy-ai-exponential]]
 Public essays and Anthropic policy proposals on frontier-model testing, transparency legislation (SB 53, RAISE, SB 315), and job-displacement frameworks.
+- [[must-pace-frontier]]
+- [[must-pace-frontier-part]]
 
 ## Collaborators
 

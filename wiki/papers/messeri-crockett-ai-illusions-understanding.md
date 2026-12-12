@@ -12,7 +12,7 @@ s2_id: ""
 keywords: [AI illusions, scientific understanding, epistemic monoculture, cognitive offloading, AI tools in science]
 domain: "general"
 code_url: ""
-cited_by: []
+cited_by: [epistemology-artificial-intelligence]
 ---
 
 ## Problem
@@ -61,3 +61,4 @@ The most influential philosophical critique of AI in science. The "monoculture" 
 - [[could-ai-slow-science]]
 - [[longino-science-social-knowledge]]
 - [[risko-gilbert-cognitive-offloading]]
+- [[ai-mediated-scientific-understanding]]

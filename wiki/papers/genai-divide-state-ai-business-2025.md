@@ -57,3 +57,4 @@ The useful, contrarian claim is that the binding constraint is *learning*, not i
 - [[firm-level-ai-complementarities]]
 - [[ai-adoption-pressure-corporate-organizations]]
 - [[ai-native-firms]]
+- [[working-ai]]

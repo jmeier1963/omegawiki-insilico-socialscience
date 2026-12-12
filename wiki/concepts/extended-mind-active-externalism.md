@@ -3,7 +3,7 @@ title: "Extended Mind / Active Externalism"
 aliases: ["extended cognition", "active externalism", "parity principle", "coupled cognitive system", "Otto's notebook"]
 tags: [philosophy-of-mind, extended-cognition, externalism, cognitive-science, human-ai-relationship]
 maturity: active
-key_papers: [extended-mind]
+key_papers: [extended-mind, epistemology-artificial-intelligence]
 first_introduced: "1998"
 date_updated: "2026-09-23"
 related_concepts: [gradual-disempowerment, cognitive-surrender, ai-strategy-foreclosure-mechanisms]

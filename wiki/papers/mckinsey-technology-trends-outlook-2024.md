@@ -38,3 +38,4 @@ Useful industry perspective on AI adoption from major management consultancy. Mo
 ## Related
 
 - supports: [[ai-capabilities-investment-advanced-rapidly-each]]
+- [[business-value-disruption-ai]]

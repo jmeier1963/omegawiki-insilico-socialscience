@@ -12,7 +12,7 @@ s2_id: ""
 keywords: [scientific understanding, AI, interpretability, hypothesis generation, conceptual discovery, Aspuru-Guzik, Krenn]
 domain: "general"
 code_url: ""
-cited_by: []
+cited_by: [epistemology-artificial-intelligence]
 ---
 
 ## Problem
@@ -62,3 +62,4 @@ The most philosophically careful treatment of AI and scientific understanding by
 - [[jumper-alphafold-protein-structure]]
 - [[iten-discovering-physical-concepts]]
 - [[udrescu-tegmark-ai-feynman]]
+- [[ai-mediated-scientific-understanding]]

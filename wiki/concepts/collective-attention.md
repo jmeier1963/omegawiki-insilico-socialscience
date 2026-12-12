@@ -6,7 +6,7 @@ maturity: active
 key_papers: [engineering-collective-attention-age-artificial-intelligence, invisible-architectures-thought-toward-new-science]
 first_introduced: "2000s"
 date_updated: 2026-05-04
-related_concepts: [cognitive-infrastructure]
+related_concepts: [cognitive-infrastructure, attention-scarcity]
 ---
 
 ## Definition

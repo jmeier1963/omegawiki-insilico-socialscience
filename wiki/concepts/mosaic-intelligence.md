@@ -4,7 +4,7 @@ aliases: ["mosaic intelligence effect", "complementary sorting advantage", "capa
 tags: [ai-economics, firm-theory, organizational-economics, complementarities, labor-market]
 maturity: emerging
 definition: "The phenomenon, in equilibrium models of firms composed of heterogeneous agents, whereby a team of complementary specialists (human or AI) can jointly reach a capability envelope that strictly dominates a single more broadly capable generalist agent — because bottleneck-penalizing aggregation of skills rewards specialization-plus-sorting over any one agent's average competence."
-key_papers: [organizing-intelligence]
+key_papers: [organizing-intelligence, economics-intelligence-how-when-does-agi]
 first_introduced: "2026"
 date_updated: 2026-11-02
 related_concepts: [firm-level-ai-complementarities, coasean-ceiling-ai-coordination]

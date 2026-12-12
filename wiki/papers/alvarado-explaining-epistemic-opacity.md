@@ -59,3 +59,4 @@ An important sharpening of the opacity debate. The agent-relative/agent-independ
 - [[beisbart-opacity-computer-simulations]]
 - [[duran-formanek-computational-reliabilism]]
 - [[matthias-responsibility-gap]]
+- [[epistemic-opacity]]

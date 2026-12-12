@@ -12,7 +12,7 @@ s2_id: ""
 keywords: [simulation opacity, process-based epistemology, graded opacity, computer simulations, Beisbart]
 domain: "general"
 code_url: ""
-cited_by: []
+cited_by: [epistemology-artificial-intelligence]
 ---
 
 ## Problem
@@ -58,3 +58,4 @@ The most careful philosophical analysis of simulation opacity, but less focused 
 - [[duran-formanek-computational-reliabilism]]
 - [[humphreys-philosophical-novelty-simulation]]
 - [[humphreys-extending-ourselves]]
+- [[epistemic-opacity]]

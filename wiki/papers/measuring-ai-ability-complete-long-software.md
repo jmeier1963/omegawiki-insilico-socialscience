@@ -13,7 +13,7 @@ tldr: "METR proposes the 50%-task-completion time horizon — the human task len
 contribution_type: [benchmark, analysis]
 datasets: [RE-Bench, HCAST]
 code_url: ""
-cited_by: [what-if-automating-ai-triggers-intelligence]
+cited_by: [what-if-automating-ai-triggers-intelligence, unverifiable-tasks-won-stop-ai-progress]
 ---
 
 ## Problem & Context
@@ -55,3 +55,4 @@ The 50%-time-horizon metric is the field's most useful single number for capabil
 
 - [[agent-autonomous-task-horizon]]
 - [[software-intelligence-explosion]]
+- [[unverifiable-tasks-won-stop-ai-progress]]

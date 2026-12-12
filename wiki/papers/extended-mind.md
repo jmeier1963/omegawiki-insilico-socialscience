@@ -13,7 +13,7 @@ tldr: "Argues via the parity principle and the Otto/Inga thought experiment that
 contribution_type: [theory, position]
 datasets: []
 code_url: ""
-cited_by: []
+cited_by: [epistemology-artificial-intelligence]
 ---
 
 ## Problem & Context

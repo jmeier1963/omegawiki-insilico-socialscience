@@ -12,7 +12,7 @@ s2_id: ""
 keywords: [deep learning opacity, internal opacity, relational opacity, scientific knowledge, predicament, Boge]
 domain: "general"
 code_url: ""
-cited_by: []
+cited_by: [epistemology-artificial-intelligence]
 ---
 
 ## Problem
@@ -60,3 +60,4 @@ The most precise philosophical treatment of what "opacity" means in DL. The two-
 - [[duran-formanek-computational-reliabilism]]
 - [[beisbart-opacity-computer-simulations]]
 - [[de-regt-understanding-scientific-understanding]]
+- [[epistemic-opacity]]

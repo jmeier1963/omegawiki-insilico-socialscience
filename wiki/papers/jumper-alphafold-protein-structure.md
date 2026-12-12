@@ -12,7 +12,7 @@ s2_id: ""
 keywords: [AlphaFold, protein structure prediction, CASP14, deep learning, structural biology, scientific breakthrough]
 domain: "ML Systems"
 code_url: "https://github.com/deepmind/alphafold"
-cited_by: [from-agi-to-asi]
+cited_by: [from-agi-to-asi, epistemology-artificial-intelligence]
 ---
 
 ## Problem

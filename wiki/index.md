@@ -17,6 +17,10 @@ papers:
     title: "The Adolescence of Technology: Confronting and Overcoming the Risks of Powerful AI"
     tags: [ai-safety, catastrophic-risk, biosecurity, power-concentration, authoritarianism, labor-displacement, existential-risk, beneficial-ai]
     importance: 3
+  - slug: adoption-impact-command-line-ai-coding
+    title: "Adoption and Impact of Command-Line AI Coding Agents"
+    tags: [coding-agents, adoption, developer-productivity, enterprise-rollout, claude-code, copilot-cli]
+    importance: 3
   - slug: advancing-mathematics-research-ai-driven-formal
     title: "Advancing Mathematics Research with AI-Driven Formal Proof Search"
     tags: [formal-proof, lean, theorem-proving, ai-mathematical-discovery, llm, agentic, erdos, combinatorics, algebraic-geometry]
@@ -160,6 +164,10 @@ papers:
   - slug: ai-safety-needs-social-scientists
     title: "AI Safety Needs Social Scientists"
     tags: [alignment, ai-safety, social-science, human-values, value-alignment, cognitive-bias, debate, rlhf]
+    importance: 4
+  - slug: ai-safety-wait
+    title: "AI Safety Can't Wait: A Framework for Bold Action to Protect the Public"
+    tags: [ai-governance, ai-safety, frontier-testing, know-your-customer, agent-control, incident-response, recursive-self-improvement, international-coordination]
     importance: 4
   - slug: ai-scientists-chatbots-maths-guardian
     title: "AI Scientists Make 'Exciting' Discovery Using Chatbots to Solve Maths Problems"
@@ -325,6 +333,10 @@ papers:
     title: "Can we automatize scientific discovery in the cognitive sciences?"
     tags: [automated-discovery, cognitive-science, foundation-models, in-silico-experimentation, hypothesis-generation]
     importance: 2
+  - slug: avalanche-hit-math-coming-ai-development
+    title: "The avalanche that hit math is coming for AI development"
+    tags: [recursive-self-improvement, superintelligence-timelines, ai-rnd-automation, ai-for-math, verifiability, software-intelligence-explosion]
+    importance: 3
   - slug: aviary-training-language-agents-challenging-scientific
     title: "Aviary: training language agents on challenging scientific tasks"
     tags: [language-agents, scientific-tasks, expert-iteration, llm-training, gymnasium, pomdp, dna-cloning, protein-design, literature-qa, inference-time-scaling]
@@ -397,6 +409,10 @@ papers:
     title: "A Mobile Robotic Chemist"
     tags: [robotic-chemistry, autonomous-lab, bayesian-optimization, photocatalysis, materials-discovery, ai-science]
     importance: 3
+  - slug: business-value-disruption-ai
+    title: "Business value and disruption from AI"
+    tags: [ai-economics, value-creation, value-capture, competitive-advantage, business-models, industry-disruption, agentic-commerce]
+    importance: 4
   - slug: cacophony-hierarchy-principled-framework-assessing-ai
     title: "From Cacophony to Hierarchy: A Principled Framework for Assessing AI Consciousness"
     tags: [ai-consciousness, philosophy-of-mind, consciousness-science, ai-welfare, interpretability, agi]
@@ -465,6 +481,10 @@ papers:
     title: "Cloud Capitalism and the AI Transition"
     tags: [platform-capitalism, cloud-computing, ai-governance, political-economy, techno-nationalism, asset-heavy, semi-vertical-integration, big-tech]
     importance: 4
+  - slug: co-existence-next-phase-ai-reading
+    title: "Co-Existence: The Next Phase of AI (Reading Highlights)"
+    tags: [jagged-frontier, human-ai-collaboration, ai-scaling, agi, book-notes]
+    importance: 2
   - slug: co-writing-essay-chatgpt-experiences-perceptions
     title: "Co-Writing an Essay with ChatGPT: Experiences and Perceptions of Students in Higher Education"
     tags: [chatgpt, writing, higher-education, co-writing, student-perceptions, case-study]
@@ -472,6 +492,10 @@ papers:
   - slug: code-binds-us-navigating-appropriateness-human
     title: "The Code That Binds Us: Navigating the Appropriateness of Human-AI Assistant Relationships"
     tags: [ai-ethics, human-ai-interaction, dependence, autonomy, care-ethics, agentic-ai, assistant-relationships]
+    importance: 3
+  - slug: cognitive-abundance-designing-organization-when-intelligence
+    title: "Cognitive Abundance: Designing the Organization When Intelligence Is No Longer Scarce"
+    tags: [cognitive-abundance, agentic-organization, governance, skill-harness, evaluation, hybrid-human-agent]
     importance: 3
   - slug: cognitive-architectures-language-agents
     title: "Cognitive Architectures for Language Agents"
@@ -513,6 +537,10 @@ papers:
     title: "Data Bottlenecks Won't Prevent an Intelligence Explosion (But They Will Slow It Down)"
     tags: [intelligence-explosion, ai-rnd-automation, data-quality, scaling-laws, ai-forecasting, software-progress]
     importance: 4
+  - slug: december-2026-ai-risk-update
+    title: "December 2026 AI R&D Risk Update"
+    tags: [recursive-self-improvement, ai-rnd-automation, responsible-scaling-policy, frontier-pacing, ai-safety, ai-governance, model-weight-security, internal-deployment]
+    importance: 5
   - slug: decoupled-diloco-resilient-distributed-ai-training
     title: "Decoupled DiLoCo: Resilient, Distributed AI Training at Scale"
     tags: [distributed-training, fault-tolerance, low-communication, ml-infrastructure, pretraining]
@@ -545,6 +573,10 @@ papers:
     title: "Democracy v the Machine: The Birth of the Digital Age and the Warnings That Were Ignored"
     tags: [ai-history, digital-history, techno-libertarianism, internet-history, democracy, artificial-state, journalism, ai-and-society]
     importance: 2
+  - slug: designing-organizations-information-rich-world
+    title: "Designing Organizations for an Information-Rich World"
+    tags: [attention-economy, information-overload, organization-design, bounded-rationality, information-processing-systems, decision-making]
+    importance: 5
   - slug: dfg-2023-generative-ai-guidelines
     title: "DFG Stellungnahme Nr. 39: Generative AI Models in Science"
     tags: [ai-policy, dfg, authorship, peer-review, transparency, scientific-integrity, germany]
@@ -601,6 +633,10 @@ papers:
     title: "The LLM Capability Funnel"
     tags: [ai-adoption, ai-economics, llm-capability, jaggedness, ai-and-society]
     importance: 3
+  - slug: economics-intelligence-how-when-does-agi
+    title: "The Economics of Intelligence: How and when does AGI lead to economic transformation?"
+    tags: [ai-economics, agi-definitions, organizational-economics, mosaic-intelligence, ai-coordination, labor-market, firm-theory]
+    importance: 3
   - slug: education-human-flourishing-conceptual-framework
     title: "Education for Human Flourishing: A Conceptual Framework"
     tags: [education, human-flourishing, oecd, policy, ai-impact, curriculum, competencies, wellbeing]
@@ -633,6 +669,10 @@ papers:
     title: "Engineering Collective Attention in the Age of Artificial Intelligence"
     tags: [collective-attention, information-ecosystem, ai-governance, misinformation, epistemic-infrastructure, deliberative-democracy]
     importance: 2
+  - slug: epistemology-artificial-intelligence
+    title: "Epistemology of Artificial Intelligence"
+    tags: [epistemology-of-ai, opacity, interpretability, justification, computational-reliabilism, epistemic-trust, scientific-understanding, philosophy-of-science, extended-mind]
+    importance: 4
   - slug: eric-schmidt-ai-science-moonshot
     title: "Eric Schmidt: AI Science Moonshot"
     tags: [ai-science, scientific-discovery, ai-moonshot, eric-schmidt, research-acceleration]
@@ -765,6 +805,10 @@ papers:
     title: "Generative Agents: Interactive Simulacra of Human Behavior"
     tags: [multi-agent, social-simulation, llm-agents, human-computer-interaction, emergent-behavior, memory, reflection, planning]
     importance: 5
+  - slug: generative-ai-quadruple-deception-trust
+    title: "Generative AI, Quadruple Deception & Trust"
+    tags: [social-epistemology, ai-ethics, deception, trust, trustworthiness, generative-ai, anthropomorphism, ai-governance]
+    importance: 4
   - slug: generative-ghosts-anticipating-benefits-risks-ai
     title: "Generative Ghosts: Anticipating Benefits and Risks of AI Afterlives"
     tags: [ai-ethics, digital-legacy, hci, ai-agents, social-impact, post-mortem-ai]
@@ -845,6 +889,10 @@ papers:
     title: "How to Share AI Riches"
     tags: [ai-economics, social-contract, inequality, sovereign-wealth-fund, redistribution, ai-and-society]
     importance: 2
+  - slug: how-tell-whether-artificial-intelligence-safe
+    title: "How to tell whether artificial intelligence is safe"
+    tags: [ai-safety, ai-evaluation, multi-agent-systems, emergent-behavior, ai-governance, dumfries-house-principles]
+    importance: 2
   - slug: human-study-did-involve-human-subjects
     title: "This human study did not involve human subjects: Validating LLM simulations as behavioral evidence"
     tags: [llm-validity, behavioral-science, statistical-calibration, silicon-sampling, methodology]
@@ -873,6 +921,10 @@ papers:
     title: "If you thought the global financial crisis was bad…"
     tags: [ai-economics, labor-displacement, financial-markets, passive-investing, systemic-risk, social-contract, ai-and-society]
     importance: 2
+  - slug: iia-three-lines-model-update-three
+    title: "The IIA's Three Lines Model: An Update of the Three Lines of Defense"
+    tags: [three-lines-model, corporate-governance, internal-audit, risk-management, assurance, accountability]
+    importance: 3
   - slug: illusion-artificial-inclusion
     title: "The Illusion of Artificial Inclusion"
     tags: [silicon-sampling, llm-ethics, inclusion, representation, human-participation, ai-surrogates, scoping-review]
@@ -941,6 +993,10 @@ papers:
     title: "Your Brain on ChatGPT: Accumulation of Cognitive Debt When Using an AI Assistant for Essay Writing"
     tags: [cognitive-offloading, eeg, brain-connectivity, chatgpt, cognitive-debt, ai-learning, neuroscience]
     importance: 3
+  - slug: kpmg-ai-quarterly-pulse-survey-q2
+    title: "KPMG AI Quarterly Pulse Survey Q2 2026"
+    tags: [enterprise-ai, survey, ai-cost-management, agent-orchestration, governance, workforce]
+    importance: 2
   - slug: krauss-debunking-paradigm-shifts
     title: "Debunking Revolutionary Paradigm Shifts in Science"
     tags: [paradigm-shift, kuhn, scientific-progress, cumulative-science, history-of-science, meta-science]
@@ -953,6 +1009,10 @@ papers:
     title: "LabOS: The AI-XR Co-Scientist That Sees and Works With Humans"
     tags: [lab-automation, xr, augmented-reality, ai-lab-assistant, human-ai-collaboration, robotics]
     importance: 2
+  - slug: language-models-don-always-say-what
+    title: "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting"
+    tags: [chain-of-thought, faithfulness, explainability, ai-safety, sycophancy, bias]
+    importance: 4
   - slug: large-language-models-computational-social-science
     title: "Large language models (LLM) in computational social science: prospects, current challenges and future directions"
     tags: [llm, computational-social-science, review, sentiment-analysis, hate-speech, social-network-analysis, css]
@@ -1109,6 +1169,10 @@ papers:
     title: "Measuring AI Ability to Complete Long Software Tasks"
     tags: [ai-evaluation, capability-forecasting, agentic-ai, task-horizon, metr, benchmark]
     importance: 4
+  - slug: measuring-impact-early-2025-ai-experienced
+    title: "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"
+    tags: [developer-productivity, rct, coding-agents, ai-impact-measurement, metr]
+    importance: 5
   - slug: measuring-progress-toward-agi-cognitive-framework
     title: "Measuring Progress Toward AGI: A Cognitive Framework"
     tags: [agi-evaluation, cognitive-taxonomy, benchmark, ai-evaluation, general-intelligence]
@@ -1141,6 +1205,10 @@ papers:
     title: "The Mixed Subjects Design: Treating Large Language Models as Potentially Informative Observations"
     tags: [silicon-sampling, causal-inference, mixed-methods, prediction-powered-inference, human-ai-collaboration, research-design]
     importance: 3
+  - slug: mixture-agents-enhances-large-language-model
+    title: "Mixture-of-Agents Enhances Large Language Model Capabilities"
+    tags: [multi-agent, llm-ensembles, model-collaboration, agent-architecture, benchmark-sota]
+    importance: 4
   - slug: mobility-network-models-covid-19-explain
     title: "Mobility network models of COVID-19 explain inequities and inform reopening"
     tags: [social-simulation, network-simulation, epidemiology, mobility-networks, health-disparities, covid-19, policy]
@@ -1177,6 +1245,10 @@ papers:
     title: "Morphing Intelligence: From IQ Measurement to Artificial Brains"
     tags: [intelligence, ai-philosophy, neuroplasticity, epigenetics, iq, artificial-intelligence, critical-theory]
     importance: 2
+  - slug: multitask-principal-agent-analyses-incentive-contracts
+    title: "Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design"
+    tags: [agency-theory, principal-agent, multitask, incentive-design, job-design, measurement, goodhart]
+    importance: 5
   - slug: murmuration-conjecture-finding-new-maths-ai
     title: "The Murmuration Conjecture: Finding New Maths with AI"
     tags: [ai-math, elliptic-curves, conjecture-formulation, machine-learning-mathematics, number-theory]
@@ -1185,6 +1257,14 @@ papers:
     title: "We Must Build AI for People; Not to Be a Person"
     tags: [ai-ethics, ai-consciousness, human-ai-interaction, ai-design, mental-health, ai-personhood, alignment]
     importance: 3
+  - slug: must-pace-frontier-part
+    title: "We Must Pace the Frontier, Part 2"
+    tags: [frontier-pacing, recursive-self-improvement, ai-legislation, ai-governance, ai-safety, third-party-evaluation, responsible-scaling-policy]
+    importance: 5
+  - slug: must-pace-frontier
+    title: "We Must Pace the Frontier"
+    tags: [frontier-pacing, recursive-self-improvement, ai-governance, ai-safety, third-party-evaluation, export-controls, international-coordination]
+    importance: 5
   - slug: narayanan-kapoor-ai-normal-technology
     title: "AI as Normal Technology"
     tags: [ai-governance, ai-ethics, technology-policy, hype-critique, normal-technology, accountability]
@@ -1369,6 +1449,10 @@ papers:
     title: "Quantifying the Persona Effect in LLM Simulations"
     tags: [persona-conditioning, silicon-sampling, annotation-variance, llm-simulation, demographic-alignment]
     importance: 3
+  - slug: quickly-there-no-time
+    title: "Quickly, There's No Time"
+    tags: [ai-timelines, recursive-self-improvement, superhuman-ai-researcher, ai-forecasting, frontier-pacing, ai-safety]
+    importance: 3
   - slug: racing-ruin
     title: "Racing to Ruin"
     tags: [ai-race-dynamics, existential-risk, game-theory, coordination-failure, transparency, ai-governance, rnd-competition, war-of-attrition]
@@ -1381,6 +1465,10 @@ papers:
     title: "Reading the Great Books in the Age of AI: On Attention, Judgment, and Remaining Human"
     tags: [ai-philosophy, humanism, liberal-education, attention, human-nature, ai-and-society, cognitive-off-loading, essay]
     importance: 2
+  - slug: reasoning-models-don-always-say-what
+    title: "Reasoning Models Don't Always Say What They Think"
+    tags: [chain-of-thought, faithfulness, ai-safety, cot-monitoring, reward-hacking, reasoning-models]
+    importance: 4
   - slug: reasoning-models-generate-societies-thought
     title: "Reasoning Models Generate Societies of Thought"
     tags: [reasoning-models, societies-of-thought, multi-agent, perspective-diversity, mechanistic-interpretability]
@@ -1393,6 +1481,10 @@ papers:
     title: "Regulating Under Uncertainty"
     tags: [ai-regulation, regulatory-uncertainty, precautionary-principle, risk-regulation, governance]
     importance: 3
+  - slug: remote-labor-index-measuring-ai-automation
+    title: "Remote Labor Index: Measuring AI Automation of Remote Work"
+    tags: [benchmark, labor-automation, agent-evaluation, economic-value, remote-work, freelance]
+    importance: 4
   - slug: replit-ai-agent-production-database-deletion
     title: "Replit AI Agent Production Database Deletion Incident"
     tags: [agentic-ai, ai-safety, vibe-coding, ai-accountability, ai-reliability, ai-and-society]
@@ -1521,9 +1613,25 @@ papers:
     title: "Spy vs. AI: How Artificial Intelligence Will Remake Espionage"
     tags: [ai-national-security, espionage, intelligence, military-ai, ai-race, counterintelligence]
     importance: 3
+  - slug: sr-11-supervisory-guidance-model-risk
+    title: "SR 11-7: Supervisory Guidance on Model Risk Management"
+    tags: [model-risk-management, model-validation, effective-challenge, banking-regulation, governance, ai-governance]
+    importance: 4
+  - slug: sr-26-revised-guidance-model-risk
+    title: "SR 26-2: Revised Guidance on Model Risk Management"
+    tags: [model-risk-management, effective-challenge, banking-regulation, risk-based-tailoring, generative-ai, ai-governance]
+    importance: 3
   - slug: state-ai-2023-generative-ai-breakout
     title: "The State of AI in 2023: Generative AI's Breakout Year"
     tags: [generative-ai, ai-adoption, ai-workforce, survey, mckinsey, enterprise-ai, ai-industry]
+    importance: 3
+  - slug: state-ai-2025-agents-innovation-transformation
+    title: "The State of AI in 2025: Agents, Innovation, and Transformation"
+    tags: [enterprise-ai, survey, ai-agents, scaling, workflow-redesign, ebit-impact, workforce]
+    importance: 3
+  - slug: state-ai-assisted-software-development-2025
+    title: "State of AI-assisted Software Development 2025 (DORA)"
+    tags: [dora, software-delivery, ai-adoption, platform-engineering, developer-productivity, organizational-capabilities]
     importance: 3
   - slug: state-ai-report-2022
     title: "State of AI Report 2022"
@@ -1581,6 +1689,10 @@ papers:
     title: "Synthetic Replacements for Human Survey Data? The Perils of Large Language Models"
     tags: [silicon-sampling, llm-bias, survey-methodology, political-science, opinion-representation, demographic-bias]
     importance: 4
+  - slug: system-card-claude-fable-claude-mythos
+    title: "System Card: Claude Fable 5 and Claude Mythos 5"
+    tags: [system-card, frontier-models, ai-safety, rsp-evaluation, cyber-capabilities, alignment-assessment, model-welfare]
+    importance: 4
   - slug: szymanski-autonomous-laboratory
     title: "An Autonomous Laboratory for the Accelerated Synthesis of Novel Materials"
     tags: [autonomous-lab, materials-discovery, active-learning, a-lab, lbnl, ai-science]
@@ -1605,6 +1717,10 @@ papers:
     title: "TheoPhysEval: Assessing AI Agents at Autonomous Theoretical Physics Problem Solving"
     tags: [ai-evaluation, benchmark, theoretical-physics, agentic-ai, jaggedness, scientific-capability, contamination]
     importance: 4
+  - slug: theory-firm-managerial-behavior-agency-costs
+    title: "Theory of the Firm: Managerial Behavior, Agency Costs and Ownership Structure"
+    tags: [agency-theory, principal-agent, corporate-governance, ownership-structure, monitoring, theory-of-the-firm]
+    importance: 5
   - slug: thinking-fast-slow-artificial-how-ai
     title: "Thinking—Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender"
     tags: [cognitive-surrender, ai-reliance, dual-process, tri-system-theory, decision-making, human-ai-interaction, automation-bias]
@@ -1625,6 +1741,10 @@ papers:
     title: "Training AI Scientists to Replicate Research"
     tags: [ai-rnd-automation, research-automation, agent-post-training, reinforcement-learning, coding-agents, benchmark, reward-design, scientific-replication]
     importance: 4
+  - slug: transformative-ai-long-term-growth-star
+    title: "Transformative AI, Long-Term Growth and r-star (BIS Annual Economic Report 2026, Box C)"
+    tags: [macroeconomics, ai-growth, natural-rate-of-interest, demand-bottleneck, labor-share, monetary-policy]
+    importance: 3
   - slug: trends-artificial-intelligence-bond-mary-meeker
     title: "Trends – Artificial Intelligence"
     tags: [ai-progress, annual-report, mary-meeker, ai-trends, ai-investment, ai-adoption, compute, data, competition]
@@ -1669,6 +1789,10 @@ papers:
     title: "Unterminiert Digitalisierung den gesellschaftlichen Konsens? (Does Digitalization Undermine Social Consensus?)"
     tags: [digitalization, social-consensus, philosophy, governance, complexity, german, ai-society]
     importance: 2
+  - slug: unverifiable-tasks-won-stop-ai-progress
+    title: "\"Unverifiable\" tasks won't stop AI progress"
+    tags: [ai-progress, verifiability, reinforcement-learning, generalization, ai-timelines, research-taste, time-horizon]
+    importance: 3
   - slug: us-vs-china-how-win-wrong
     title: "US vs China: How to Win the Wrong AI Race"
     tags: [us-china-ai, ai-race, platforms, coordination, ai-strategy, geopolitics, platform-economics]
@@ -1793,6 +1917,10 @@ papers:
     title: "Work at the Frontier: How AI is expanding what people do at work"
     tags: [ai-economics, labor-market, task-based-framework, occupational-boundaries, usage-telemetry, ai-and-society]
     importance: 3
+  - slug: working-ai
+    title: "Working with AI"
+    tags: [ai-adoption, organizational-change, enterprise-ai, labor-market, coding-agents, qualitative-research, offshoring]
+    importance: 4
   - slug: xu-political-bias-llms
     title: "Political Bias in Large Language Models"
     tags: [political-bias, llm, bias, fairness, alignment, survey]
@@ -1813,60 +1941,12 @@ papers:
     title: "YuLan-OneSim: Towards the Next Generation of Social Simulator with Large Language Models"
     tags: [multi-agent-simulation, llm-agents, social-simulation, agent-based-modeling, automated-research, distributed-systems]
     importance: 4
-  - slug: mixture-agents-enhances-large-language-model
-    title: "Mixture-of-Agents Enhances Large Language Model Capabilities"
-    tags: [multi-agent, llm-ensembles, model-collaboration, agent-architecture, benchmark-sota]
-    importance: 4
-  - slug: measuring-impact-early-2025-ai-experienced
-    title: "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity"
-    tags: [developer-productivity, rct, coding-agents, ai-impact-measurement, metr]
-    importance: 5
-  - slug: reasoning-models-don-always-say-what
-    title: "Reasoning Models Don't Always Say What They Think"
-    tags: [chain-of-thought, faithfulness, ai-safety, cot-monitoring, reward-hacking, reasoning-models]
-    importance: 4
-  - slug: language-models-don-always-say-what
-    title: "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting"
-    tags: [chain-of-thought, faithfulness, explainability, ai-safety, sycophancy, bias]
-    importance: 4
-  - slug: remote-labor-index-measuring-ai-automation
-    title: "Remote Labor Index: Measuring AI Automation of Remote Work"
-    tags: [benchmark, labor-automation, agent-evaluation, economic-value, remote-work, freelance]
-    importance: 4
-  - slug: transformative-ai-long-term-growth-star
-    title: "Transformative AI, Long-Term Growth and r-star (BIS Annual Economic Report 2026, Box C)"
-    tags: [macroeconomics, ai-growth, natural-rate-of-interest, demand-bottleneck, labor-share, monetary-policy]
-    importance: 3
-  - slug: co-existence-next-phase-ai-reading
-    title: "Co-Existence: The Next Phase of AI (Reading Highlights)"
-    tags: [jagged-frontier, human-ai-collaboration, ai-scaling, agi, book-notes]
-    importance: 2
-  - slug: system-card-claude-fable-claude-mythos
-    title: "System Card: Claude Fable 5 and Claude Mythos 5"
-    tags: [system-card, frontier-models, ai-safety, rsp-evaluation, cyber-capabilities, alignment-assessment, model-welfare]
-    importance: 4
-  - slug: cognitive-abundance-designing-organization-when-intelligence
-    title: "Cognitive Abundance: Designing the Organization When Intelligence Is No Longer Scarce"
-    tags: [cognitive-abundance, agentic-organization, governance, skill-harness, evaluation, hybrid-human-agent]
-    importance: 3
-  - slug: state-ai-assisted-software-development-2025
-    title: "State of AI-assisted Software Development 2025 (DORA)"
-    tags: [dora, software-delivery, ai-adoption, platform-engineering, developer-productivity, organizational-capabilities]
-    importance: 3
-  - slug: kpmg-ai-quarterly-pulse-survey-q2
-    title: "KPMG AI Quarterly Pulse Survey Q2 2026"
-    tags: [enterprise-ai, survey, ai-cost-management, agent-orchestration, governance, workforce]
-    importance: 2
-  - slug: state-ai-2025-agents-innovation-transformation
-    title: "The State of AI in 2025: Agents, Innovation, and Transformation"
-    tags: [enterprise-ai, survey, ai-agents, scaling, workflow-redesign, ebit-impact, workforce]
-    importance: 3
-  - slug: adoption-impact-command-line-ai-coding
-    title: "Adoption and Impact of Command-Line AI Coding Agents"
-    tags: [coding-agents, adoption, developer-productivity, enterprise-rollout, claude-code, copilot-cli]
-    importance: 3
 
 concepts:
+  - slug: agency-costs
+    title: "Agency Costs"
+    tags: [agency-theory, principal-agent, corporate-governance, incentive-design, delegation]
+    maturity: stable
   - slug: agent-autonomous-task-horizon
     title: "Agent Autonomous Task Horizon"
     tags: [agentic-ai, benchmark, capability-measurement, metr, autonomous-agents]
@@ -1951,10 +2031,18 @@ concepts:
     title: "AI-Generated Future Self Simulation"
     tags: [human-ai-interaction, wellbeing, future-self, hci, personalized-ai, mental-health]
     maturity: emerging
+  - slug: ai-know-your-customer
+    title: "AI Know Your Customer"
+    tags: [ai-governance, misuse-prevention, compute-governance, ai-safety]
+    maturity: emerging
   - slug: ai-mathematical-discovery
     title: "AI-Assisted Mathematical Discovery"
     tags: [ai-math, formal-reasoning, theorem-proving, mathematical-discovery, llm]
     maturity: emerging
+  - slug: ai-mediated-scientific-understanding
+    title: "AI-Mediated Scientific Understanding"
+    tags: [scientific-understanding, epistemology-of-ai, philosophy-of-science, opacity, explanation, prediction-vs-explanation]
+    maturity: active
   - slug: ai-native-research-organization
     title: "AI-Native Research Organization"
     tags: [research-organization, recursive-self-improvement, human-machine-teaming, automated-science, collective-intelligence, ai-governance]
@@ -2007,6 +2095,10 @@ concepts:
     title: "AI Training Data Copyright"
     tags: [ai-policy, copyright, data-economy, ai-litigation, eu-regulation]
     maturity: emerging
+  - slug: ai-value-capture
+    title: "AI Value Capture"
+    tags: [ai-economics, competitive-advantage, business-models, industry-disruption]
+    maturity: emerging
   - slug: ai-water-footprint
     title: "AI Water Footprint"
     tags: [sustainable-ai, environmental-impact, data-centers, water]
@@ -2023,6 +2115,10 @@ concepts:
     title: "Asymmetric Understanding"
     tags: [ai-economics, finance, explainability, alignment, epistemics, market-microstructure, monetary-policy]
     maturity: emerging
+  - slug: attention-scarcity
+    title: "Attention Scarcity"
+    tags: [attention-economy, information-overload, bounded-rationality, organization-design, decision-making]
+    maturity: stable
   - slug: automated-research-pipeline
     title: "Automated Research Pipeline"
     tags: [research-automation, llm-agents, scientific-discovery, ai-science]
@@ -2099,6 +2195,10 @@ concepts:
     title: "Collective Attention"
     tags: [collective-attention, information-ecosystem, social-cognition, epistemic-infrastructure]
     maturity: active
+  - slug: computational-reliabilism
+    title: "Computational Reliabilism"
+    tags: [epistemology-of-ai, justification, reliabilism, computer-simulation, opacity, epistemic-trust]
+    maturity: active
   - slug: compute-scaling-axis-organizations
     title: "Compute as a Scaling Axis for Organizations"
     tags: [ai-rnd-automation, pretraining, organizational-scaling, agentic-ai, ai-economics]
@@ -2147,6 +2247,14 @@ concepts:
     title: "Economically Valuable Task Benchmark"
     tags: [ai-evaluation, benchmark, ai-economics, labor-market, capability-measurement]
     maturity: emerging
+  - slug: embedded-evaluators
+    title: "Embedded Evaluators"
+    tags: [ai-governance, ai-safety, third-party-evaluation, auditing, transparency]
+    maturity: emerging
+  - slug: epistemic-opacity
+    title: "Epistemic Opacity"
+    tags: [epistemology-of-ai, opacity, interpretability, philosophy-of-science, deep-learning, computer-simulation]
+    maturity: active
   - slug: exaptation-ai-research
     title: "Exaptation in AI Research"
     tags: [research-evaluation, benchmarking, science-of-science, philosophy-of-science, ai-policy]
@@ -2183,6 +2291,10 @@ concepts:
     title: "Frontier AI Compute Governance"
     tags: [frontier-ai, compute, ai-safety, ai-governance, regulation, scaling-laws]
     maturity: active
+  - slug: frontier-pacing
+    title: "Frontier Pacing"
+    tags: [ai-governance, ai-safety, recursive-self-improvement, responsible-scaling-policy, ai-rnd-automation]
+    maturity: emerging
   - slug: genai-divide-enterprise-learning-gap
     title: "GenAI Divide and the Enterprise Learning Gap"
     tags: [enterprise-ai, ai-adoption, ai-roi, organizational-ai, genai]
@@ -2327,6 +2439,10 @@ concepts:
     title: "Mobility Network Epidemic Simulation"
     tags: [social-simulation, network-simulation, epidemiology, mobility-networks, computational-social-science]
     maturity: active
+  - slug: model-risk-management
+    title: "Model Risk Management"
+    tags: [model-risk-management, governance, banking-regulation, model-validation, ai-governance, verification]
+    maturity: stable
   - slug: mosaic-intelligence
     title: "Mosaic Intelligence"
     tags: [ai-economics, firm-theory, organizational-economics, complementarities, labor-market]
@@ -2335,6 +2451,10 @@ concepts:
     title: "Multi-Agent Scaling Laws"
     tags: [multi-agent, group-agency, collective-intelligence, scaling-laws, asi, emergence]
     maturity: emerging
+  - slug: multitask-incentive-problem
+    title: "Multitask Incentive Problem"
+    tags: [agency-theory, incentive-design, measurement, goodhart, reward-hacking, job-design]
+    maturity: stable
   - slug: mutually-assured-compute-destruction
     title: "Mutually Assured Compute Destruction (MACD)"
     tags: [ai-governance, compute, ai-safety, geopolitics, deterrence, ai-race-dynamics]
@@ -2399,6 +2519,10 @@ concepts:
     title: "Public Equity in AI"
     tags: [ai-ownership, predistribution, radical-markets, ai-policy, data-economy]
     maturity: emerging
+  - slug: quadruple-deception
+    title: "Quadruple Deception"
+    tags: [social-epistemology, ai-ethics, deception, trust, generative-ai]
+    maturity: emerging
   - slug: research-taste-bottleneck
     title: "Research Taste Bottleneck"
     tags: [ai-rnd-automation, recursive-self-improvement, human-ai-division-labor, research-automation, ai-capabilities]
@@ -2415,6 +2539,10 @@ concepts:
     title: "Returns to Research Effort (r)"
     tags: [intelligence-explosion, ai-rnd-automation, growth-economics, feedback-loops, semi-endogenous-growth]
     maturity: active
+  - slug: rsi-speed-limit
+    title: "RSI Speed Limit"
+    tags: [recursive-self-improvement, ai-governance, frontier-pacing, ai-rnd-automation, ai-safety]
+    maturity: emerging
   - slug: scaling-law-data-compensation
     title: "Scaling-Law Data Compensation"
     tags: [data-economy, ai-compensation, scaling-laws, data-markets, ai-policy]
@@ -2499,10 +2627,18 @@ concepts:
     title: "Task Crossover"
     tags: [ai-economics, labor-market, task-based-framework, occupational-boundaries, division-of-labor, ai-and-society]
     maturity: emerging
+  - slug: task-verifiability
+    title: "Task Verifiability"
+    tags: [reinforcement-learning, ai-progress, generalization, ai-timelines]
+    maturity: emerging
   - slug: the-artificial-state
     title: "The Artificial State"
     tags: [ai-history, democracy, techno-libertarianism, power-concentration, ai-and-society]
     maturity: emerging
+  - slug: three-lines-model
+    title: "Three Lines Model"
+    tags: [corporate-governance, internal-audit, risk-management, assurance, accountability]
+    maturity: stable
   - slug: total-research-transparency
     title: "Total Research Transparency"
     tags: [ai-governance, ai-safety, transparency, ai-race-dynamics, compute-governance]
@@ -2565,6 +2701,9 @@ people:
   - slug: christopher-summerfield
     kind: researcher
     affiliation: "University of Oxford / UK AI Security Institute"
+  - slug: claus-beisbart
+    kind: researcher
+    affiliation: "University of Bern, Institute of Philosophy"
   - slug: dahyeon-kim
     kind: researcher
     affiliation: "INSEAD"
@@ -2634,6 +2773,9 @@ people:
   - slug: joon-sung-park
     tags: [llm-agents, social-simulation, human-computer-interaction, generative-ai]
     affiliation: "Stanford University"
+  - slug: judith-simon
+    kind: researcher
+    affiliation: "University of Hamburg (Department of Informatics)"
   - slug: kathleen-thelen
     tags: [political-economy, comparative-politics, institutional-change, varieties-of-capitalism, platform-capitalism]
     affiliation: "MIT (Ford Professor of Political Science)"

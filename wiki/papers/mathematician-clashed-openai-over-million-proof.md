@@ -61,3 +61,4 @@ The article is properly skeptical of its most dramatic possible claim (training-
 - [[why-tiny-social-media-post-mathematicians]] — closely adjacent existing wiki page on how AI is unsettling working norms and credit practices in the mathematics community.
 - [[ai-co-mathematician-accelerating-mathematicians-agentic]] — this article is a real-world, adversarial data point for the same phenomenon (AI systems materially accelerating mathematical proof-finding) that page treats more programmatically.
 - [[new-york-times-company-microsoft-corporation]] — this article's own outlet is mid-litigation against one of its subjects (OpenAI/Microsoft) over training-data copyright, which the article discloses.
+- [[avalanche-hit-math-coming-ai-development]]

@@ -18,6 +18,7 @@ type:
 ## Recent work
 
 - [[how-employment-changing-anthropic]] — with Nathan Wilmers, Regina Catipon, and Peter McCrory, uses comprehensive internal Anthropic data and a staggered-adoption natural experiment to document AI's causal effects on productivity, hiring composition, and work organization within the company.
+- [[working-ai]]
 
 ## My notes
 

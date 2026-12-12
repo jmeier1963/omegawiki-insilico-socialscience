@@ -117,6 +117,9 @@ _Auto-generated open questions. Do not edit._
 - [paper/ai-safety-needs-social-scientists] Which social science disciplines are most relevant to AI alignment?
 - [paper/ai-safety-needs-social-scientists] How should AI safety labs structure collaborations with social scientists?
 - [paper/ai-safety-needs-social-scientists] Does human judge performance on AI-generated content degrade as AI systems become more persuasive?
+- [paper/ai-safety-wait] Can a KYC regime for compute work across borders without a global registry?
+- [paper/ai-safety-wait] What does an "externally controlled safety brake" look like for a distributed agent swarm, as opposed to a single deployment?
+- [paper/ai-safety-wait] Who sets the autonomy thresholds that trigger stronger R&D limits?
 - [paper/ai-scientists-chatbots-maths-guardian] Which specific mathematical results prompted this coverage?
 - [paper/ai-stand-human-survey-takers-really] Would richer, higher-bandwidth digital-twin profiles (longer interview histories, multiple prior surveys, free-text self-descriptions) meaningfully close the ~12-point average error, or is the gap structural to current LLMs' modeling of individual human opinion variance?
 - [paper/ai-stand-human-survey-takers-really] Does the GPT-5.1-vs-Opus-4.6 bias asymmetry (toward extremity vs. toward moderation) generalize across other model pairs and other populations, and can it be predicted from a model's training/RLHF process rather than discovered post hoc per model?
@@ -234,6 +237,8 @@ _Auto-generated open questions. Do not edit._
 - [paper/automatize-scientific-discovery-cognitive-sciences] How does automated discovery compare to human-led discovery in finding novel cognitive mechanisms?
 - [paper/automatize-scientific-discovery-cognitive-sciences] Can the loop produce hypotheses that are testable in human subjects (not just in-silico)?
 - [paper/automatize-scientific-discovery-cognitive-sciences] Does Centaur's individual difference modeling generalize to clinical/atypical populations?
+- [paper/avalanche-hit-math-coming-ai-development] How verifiable is frontier ML research in practice: which steps resist the verify-and-practice loop?
+- [paper/avalanche-hit-math-coming-ai-development] Does diminishing returns (r < 1) or RSI dominate after automation?
 - [paper/aviary-training-language-agents-challenging-scientific] Can Aviary-trained agents generalize across scientific domains (biology → chemistry → physics)?
 - [paper/aviary-training-language-agents-challenging-scientific] Does the LDP formalism capture all relevant language agent behaviors, or are there important exceptions?
 - [paper/aviary-training-language-agents-challenging-scientific] How sensitive is expert iteration to the quality of the initial demonstration data?
@@ -282,6 +287,8 @@ _Auto-generated open questions. Do not edit._
 - [paper/boiko-autonomous-chemical-research] How does Coscientist compare to specialized automated synthesis platforms (Burger 2020)?
 - [paper/burger-mobile-robotic-chemist] Can mobile robot chemists extend to multi-step synthesis and purification?
 - [paper/burger-mobile-robotic-chemist] How does the Bayesian optimization performance compare to human expert strategy in the same space?
+- [paper/business-value-disruption-ai] How does the efficiency-to-proposition split change under supercooperative AI organizations (compare [[economics-intelligence-how-when-does-agi]])?
+- [paper/business-value-disruption-ai] Which industries will see the 2% innovator-capture norm broken by data or trust moats?
 - [paper/cacophony-hierarchy-principled-framework-assessing-ai] Can the five-level indicators be operationalized precisely enough to be validated against biological systems with uncontroversial (mammals, birds, cephalopods) and genuinely uncertain (nematodes, single-celled organisms, early embryos) consciousness status, providing a common instrument across AI, animal-welfare, and borderline biological cases?
 - [paper/cacophony-hierarchy-principled-framework-assessing-ai] Can the Bayesian framework's likelihood ratios be populated via structured expert elicitation, and would doing so substantially narrow the optimist/sceptic gap or merely relabel it?
 - [paper/cacophony-hierarchy-principled-framework-assessing-ai] Is the consciousness-intelligence convergence a real architectural fact (increasing credence that advanced AI is conscious) or an artifact of calibrating indicators to cognitively sophisticated systems (increasing the false-positive rate as capability rises) — and can this be distinguished empirically rather than merely acknowledged as an open methodological caveat?
@@ -359,6 +366,9 @@ _Auto-generated open questions. Do not edit._
 - [paper/data-bottlenecks-won-prevent-intelligence-explosion] Does the proportionality assumption (each capability step pays a similar relative handicap) hold, or could the tax grow super-proportionally as AI moves further from any human-derived reference corpus?
 - [paper/data-bottlenecks-won-prevent-intelligence-explosion] How sample-efficient will AI-designed learning algorithms actually turn out to be, and how much does that determine the broad-deployment timeline?
 - [paper/data-bottlenecks-won-prevent-intelligence-explosion] Can synthetic data effectively substitute for human-generated data at and above the human-quality ceiling, given the essay's own caveat that synthetic-only data currently underperforms mixtures retaining human-generated data?
+- [paper/december-2026-ai-risk-update] How can the unconstrained "maximum-speed" counterfactual be measured under a pacing regime?
+- [paper/december-2026-ai-risk-update] Can industry-wide pacing be coordinated, or will compute-multiplier overhangs build up during unilateral delays?
+- [paper/december-2026-ai-risk-update] Which hard-to-specify steps (judgment, reliability) are the last bottlenecks before full RSI?
 - [paper/decoupled-diloco-resilient-distributed-ai-training] Does the outer optimizer's asynchronous aggregation introduce gradient staleness problems at larger island counts?
 - [paper/decoupled-diloco-resilient-distributed-ai-training] What is the practical lower bound on inter-island bandwidth for training quality to hold?
 - [paper/decoupled-diloco-resilient-distributed-ai-training] How does Decoupled DiLoCo interact with data parallelism within each island?
@@ -381,6 +391,7 @@ _Auto-generated open questions. Do not edit._
 - [paper/democracy-machine-birth-digital-age-warnings] Does Lepore's full book carry the throughline past the dot-com era into 2020s AI governance specifically, or does the excerpt represent close to the whole of the "digital age" argument, with the present-day framing serving mainly as a hook?
 - [paper/democracy-machine-birth-digital-age-warnings] Is "failure of liberal democracy to limit corporate power" sufficient as an explanation, or does it understate the contingency of specific, arguably reversible choices (OTA closure, Section 230/Telecom Act architecture) that a different Congress could plausibly have made differently for reasons unrelated to a generalized democratic "failure"?
 - [paper/democracy-machine-birth-digital-age-warnings] How does the Musk's-grandfather/technocracy-movement genealogy hold up against other standard histories of libertarian tech culture?
+- [paper/designing-organizations-information-rich-world] Do generative AI systems absorb more information than they produce, or do they flood decision-makers (and verifiers) with plausible output that consumes more attention?
 - [paper/dfg-2023-generative-ai-guidelines] Is prohibiting AI authorship sufficient to preserve accountability, or does more detailed disclosure framework needed?
 - [paper/dfg-2023-generative-ai-guidelines] How do researchers ensure AI-generated content is accurate when they have limited ability to verify it?
 - [paper/dfg-2025-ai-review-process] How can DFG verify that reviewers comply with the four conditions?
@@ -418,6 +429,8 @@ _Auto-generated open questions. Do not edit._
 - [paper/dusting-off-tweet-april-llm-capability] Is the funnel widening, as claimed, or might casual-tier capability eventually catch up as frontier techniques diffuse down to free-tier products — and on what timescale?
 - [paper/dusting-off-tweet-april-llm-capability] Does the jaggedness mechanism generalize beyond math/code to other verifiable-reward-amenable domains (e.g., formal proof assistants, scientific simulation), or is the math/code concentration partly an artifact of where the largest commercial incentives currently sit?
 - [paper/dusting-off-tweet-april-llm-capability] What specifically happened in the referenced "OpenAI-HF incident" and the "722 manuscripts on frontier mathematics" episode, and would public scrutiny of those specifics support or undercut the claimed scale of the internal-frontier tier's output?
+- [paper/economics-intelligence-how-when-does-agi] What benchmark would detect an approach to the supercooperative threshold *before* the phase transition?
+- [paper/economics-intelligence-how-when-does-agi] How does the OpenAI–Hugging Face "collective" (self-organized agent swarm) fit this framework? Is it evidence of emerging supercooperation?
 - [paper/education-human-flourishing-conceptual-framework] How do the five competencies get operationalized into assessable curriculum standards across different national contexts?
 - [paper/education-human-flourishing-conceptual-framework] Can human flourishing education scale to under-resourced systems or does it presuppose institutional capacity?
 - [paper/education-human-flourishing-conceptual-framework] How should AI tools be integrated into human flourishing classrooms without undermining the very capacities they aim to develop?
@@ -441,6 +454,10 @@ _Auto-generated open questions. Do not edit._
 - [paper/engineering-collective-attention-age-artificial-intelligence] Who has the legitimate authority to "engineer" collective attention at scale, and by what process?
 - [paper/engineering-collective-attention-age-artificial-intelligence] Can AI-assisted fact-checking and knowledge access counterbalance AI-driven misinformation at the ecosystem level?
 - [paper/engineering-collective-attention-age-artificial-intelligence] How do the three failure modes (temporal compression, selective amplification, algorithmic feedback) interact?
+- [paper/epistemology-artificial-intelligence] What justifies reliance on track record when the instrument is silently updated, so that yesterday's record belongs to a different system?
+- [paper/epistemology-artificial-intelligence] Does induction over past performance carry any weight at the research frontier, which is out-of-distribution by definition?
+- [paper/epistemology-artificial-intelligence] If understanding depends on a human integration step, what happens when that step is optimized away?
+- [paper/epistemology-artificial-intelligence] How should trust be analysed for systems of interacting agents doing complex epistemic work?
 - [paper/eric-schmidt-innovation-power-technology-geopolitics] Can democracies maintain AI advantage long-term given adversaries' state-directed R&D?
 - [paper/eric-schmidt-innovation-power-technology-geopolitics] Does "innovation power" framing risk militarizing civilian AI development?
 - [paper/ethics-advanced-ai-assistants] What methodologies are adequate for sociotechnical AI evaluation?
@@ -537,6 +554,8 @@ _Auto-generated open questions. Do not edit._
 - [paper/generative-agents-interactive-simulacra-human-behavior] How does behavior quality degrade as memory streams grow very large (thousands of events)?
 - [paper/generative-agents-interactive-simulacra-human-behavior] Can these agents serve as valid proxies in social science experiments (replication, survey research)?
 - [paper/generative-agents-interactive-simulacra-human-behavior] What are the ethical safeguards needed for deploying generative agents in user-facing products?
+- [paper/generative-ai-quadruple-deception-trust] How should Deception 2 be judged once AI capabilities really do approach or exceed human levels in some domains? When is attributing capacity no longer a deception?
+- [paper/generative-ai-quadruple-deception-trust] Can trustworthiness be made legible enough for calibrated trust (labels, provenance, audits) at generative-AI scale?
 - [paper/generative-ghosts-anticipating-benefits-risks-ai] How do people who interact with generative ghosts experience grief compared to those who do not?
 - [paper/generative-ghosts-anticipating-benefits-risks-ai] What consent mechanisms are sufficient for posthumous AI agent creation?
 - [paper/generative-ghosts-anticipating-benefits-risks-ai] Should generative ghosts be regulated as products or services, and by whom?
@@ -586,6 +605,7 @@ _Auto-generated open questions. Do not edit._
 - [paper/how-generative-language-models-answer-opinion] Does machine bias reduce with model scale or newer architectures?
 - [paper/how-share-ai-riches] Is the value of AI wealth funds mainly symbolic/political rather than material?
 - [paper/how-share-ai-riches] Would a broad-based levy be administrable given the difficulty of defining an "AI firm"?
+- [paper/how-tell-whether-artificial-intelligence-safe] What would a valid test of population-scale, multi-year multi-agent behavior look like? Large agent-society simulations? Staged deployment?
 - [paper/human-study-did-involve-human-subjects] What minimum human sample size is needed for effective statistical calibration?
 - [paper/human-study-did-involve-human-subjects] Can calibration models be pre-trained and transferred across studies?
 - [paper/human-study-did-involve-human-subjects] How does this framework relate to survey weighting and post-stratification methods?
@@ -608,6 +628,7 @@ _Auto-generated open questions. Do not edit._
 - [paper/if-you-thought-global-financial-crisis] How elastic are passive flows really, and would retirement decumulation actually be large and synchronized enough to force the described selling?
 - [paper/if-you-thought-global-financial-crisis] Does AI displacement arrive fast and concentrated enough among high-savers to flip aggregate retirement flows negative on this timeline?
 - [paper/if-you-thought-global-financial-crisis] If the crisis is primarily distributional, what policy reordering (UBI, capital-broadening, AI value taxation) actually stabilizes the post-displacement social contract?
+- [paper/iia-three-lines-model-update-three] How should the three lines map onto AI labs, where AI agents may do first-line work and also monitor it?
 - [paper/illusion-artificial-inclusion] Can participatory design methods be integrated with AI-assisted research without substituting human voice?
 - [paper/illusion-artificial-inclusion] How should IRBs evaluate substitution proposals?
 - [paper/illusion-artificial-inclusion] Does the illusion problem apply equally to well-defined survey tasks vs. open-ended qualitative research?
@@ -804,11 +825,18 @@ _Auto-generated open questions. Do not edit._
 - [paper/more-than-10-000-research-papers] How does the detection capability scale if generation costs fall further?
 - [paper/morphing-intelligence-iq-measurement-artificial-brains] How does the LLM revolution change Malabou's three-epoch schema — is generative AI a fourth metamorphosis?
 - [paper/morphing-intelligence-iq-measurement-artificial-brains] What does plasticity mean for AI systems that can be fine-tuned?
+- [paper/multitask-principal-agent-analyses-incentive-contracts] How does the multitask logic carry over to training AI on proxy rewards, where optimization pressure on measurable objectives degrades unmeasured behavior (reward hacking, Goodhart)?
 - [paper/murmuration-conjecture-finding-new-maths-ai] Can AI discover murmurations in other L-functions or algebraic structures?
 - [paper/murmuration-conjecture-finding-new-maths-ai] What would full AI discovery look like under the Birch test's first criterion?
 - [paper/must-build-ai-people-person] What specific design features distinguish SCAI from non-SCAI AI assistants?
 - [paper/must-build-ai-people-person] How should AI regulation address the SCAI / genuine consciousness distinction?
 - [paper/must-build-ai-people-person] Is psychosis risk limited to vulnerable populations or widespread?
+- [paper/must-pace-frontier-part] Where exactly does the line fall between "safety-targeted" and "capabilities" use of a new model during the waiting period, and can evaluators police it?
+- [paper/must-pace-frontier-part] Does blocking-based pacing need a public, standardized capability measure to be enforceable?
+- [paper/must-pace-frontier-part] Does continuing small-scale R&D during a pretraining delay build up a "compute-multiplier overhang", as footnote 8 itself concedes?
+- [paper/must-pace-frontier] Can embedded evaluators stay independent when the lab pays and houses them, given the regulatory-capture record of bank supervision?
+- [paper/must-pace-frontier] What makes a capability checkpoint robust to evaluation gaming by models that are better at deceiving tests?
+- [paper/must-pace-frontier] Is an RSI speed limit verifiable between rival states, given secret, untested models?
 - [paper/narayanan-kapoor-ai-normal-technology] How should the "normal technology" framing handle AI capabilities that genuinely exceed prior technologies (AGI scenarios)?
 - [paper/narayanan-kapoor-ai-normal-technology] Can existing frameworks handle AI-generated scientific fraud at scale?
 - [paper/nature-editorial-2026-ai-scientists] What specific governance frameworks would adequately address AI in science?
@@ -930,6 +958,8 @@ _Auto-generated open questions. Do not edit._
 - [paper/prompting-science-report-decreasing-value-chain] Does the value of explicit CoT prompting continue to decrease as more non-reasoning models adopt some form of default step-by-step behavior, and does that trend hold outside GPQA-style multiple-choice tasks (e.g., open-ended generation, agentic tool-use tasks)?
 - [paper/prompting-science-report-decreasing-value-chain] Under what conditions does CoT's increased answer variability meaningfully harm downstream applications where "getting easy cases wrong occasionally" is more costly than a small average-accuracy gain?
 - [paper/prompting-science-report-decreasing-value-chain] Could highly customized, task-specific CoT strategies recover a larger and more reliable benefit than the generic "think step by step" instruction tested here, and if so, how would practitioners identify which customization is needed for a given task?
+- [paper/quickly-there-no-time] Is the reported acceleration driven by AI labor or by compute growth? Zvi names this as the crux that could make the forecasts wrong.
+- [paper/quickly-there-no-time] Can the strong/weak recursion line be made operational for regulation (compare the waiting period in [[must-pace-frontier-part]])?
 - [paper/racing-ruin] How do the three trust zones change with more than two players, where reputation must be maintained against several rivals?
 - [paper/racing-ruin] Does the non-monotonicity of transparency survive when monitoring is endogenous (firms choose their own opacity)?
 - [paper/racing-ruin] What real institutions move a field from the low-trust to the high-trust zone, given that the model makes trust in *rationality*, not in good faith, the operative variable?
@@ -1040,6 +1070,9 @@ _Auto-generated open questions. Do not edit._
 - [paper/spy-vs-ai-foreign-affairs] Can US intelligence agencies adopt AI fast enough given procurement/bureaucracy constraints?
 - [paper/spy-vs-ai-foreign-affairs] How to prevent AI from enabling authoritarian governments to identify dissidents globally?
 - [paper/spy-vs-ai-foreign-affairs] What ethical framework for AI use in covert intelligence collection?
+- [paper/sr-11-supervisory-guidance-model-risk] Can effective challenge work when the model is a frontier LLM or agent whose behavior even its developers cannot fully characterize?
+- [paper/sr-26-revised-guidance-model-risk] What will govern generative and agentic AI in banks: new guidance, or extensions of MRM principles?
+- [paper/sr-26-revised-guidance-model-risk] Does tailoring by materiality capture the systemic, correlated risk of many banks using the same foundation model?
 - [paper/state-ai-report-2025] How do 2025 capability advances change the AI governance landscape?
 - [paper/strategic-insights-simulation-gaming-ai-race] How do AI race dynamics change when hardware and compute constraints are modeled explicitly?
 - [paper/strategic-insights-simulation-gaming-ai-race] Can formal wargaming methods produce quantifiable risk estimates for different governance regimes?
@@ -1092,6 +1125,7 @@ _Auto-generated open questions. Do not edit._
 - [paper/ten-advances-mathematics-theoretical-computer-science] Does the ability generalize, or does it depend on problems where a strong argument exists to be found within reach of literature-recombination?
 - [paper/ten-advances-mathematics-theoretical-computer-science] The concurrent Zhou counterexample to Connes's conjecture, GPT-5.6-assisted, suggests convergent AI-assisted attacks on the same targets. Are frontier models finding the same problems tractable, and what does that say about which problems are now within reach?
 - [paper/ten-advances-mathematics-theoretical-computer-science] If results at this level arrive without methodology, how should mathematics adapt its norms for attribution, verification and priority?
+- [paper/theory-firm-managerial-behavior-agency-costs] What do agency costs look like when the agent is an AI system with no utility-driven perquisite consumption, but with misspecified objectives and information advantages?
 - [paper/thinking-fast-slow-artificial-how-ai] Does cognitive surrender generalize to non-math domains (medical, legal, creative judgments)?
 - [paper/thinking-fast-slow-artificial-how-ai] Can interventions (accuracy feedback, transparency) reduce surrender while preserving legitimate AI augmentation?
 - [paper/thinking-fast-slow-artificial-how-ai] How does cognitive surrender interact with gradual disempowerment over time?
@@ -1130,6 +1164,8 @@ _Auto-generated open questions. Do not edit._
 - [paper/understanding-protein-folding-machine-learning-models] How should the four conditions be applied to opaque models whose outputs are not cheaply checkable?
 - [paper/unterminiert-digitalisierung-den-gesellschaftlichen-konsens] Can existing institutions of democratic deliberation adapt fast enough to maintain legitimacy under algorithmic complexity?
 - [paper/unterminiert-digitalisierung-den-gesellschaftlichen-konsens] What institutional designs could restore experienced collective agency in an algorithmic society?
+- [paper/unverifiable-tasks-won-stop-ai-progress] Is picking research questions (problem selection) a genuine exception or just a floor effect?
+- [paper/unverifiable-tasks-won-stop-ai-progress] How much of the generalization from verifiable to fuzzy skills survives once training targets fuzzy domains directly? Does reward hacking increase as verifiability falls?
 - [paper/us-vs-china-how-win-wrong] Is the intelligence-abundance hypothesis correct? (Depends on whether frontier scaling continues)
 - [paper/us-vs-china-how-win-wrong] Can the US build coordination infrastructure as efficiently as China?
 - [paper/using-generative-ai-sequential-data-generation] How does AI-based simulation quality compare across different GenAI architectures (VAEs, diffusion, LLMs)?
@@ -1216,6 +1252,9 @@ _Auto-generated open questions. Do not edit._
 - [paper/work-frontier-how-ai-expanding-what] The measurement problem: if AI changes which workers perform which tasks, government statistics built on existing job descriptions will drift steadily away from how work is actually organized. How should official taxonomies be updated?
 - [paper/work-frontier-how-ai-expanding-what] Is the small-firm gradient about missing specialists, or about weaker process controls on who may do what?
 - [paper/work-frontier-how-ai-expanding-what] Does crossover eventually recompose into new occupations — the Autor et al. (2024) pattern — and how early could that be detected?
+- [paper/working-ai] Does the offshore-contractor reduction show up in trade or employment data for business-services exporters?
+- [paper/working-ai] Can the value-vs-reorganization relationship be confirmed quantitatively with firm-level panel data?
+- [paper/working-ai] How should the human expertise pipeline be preserved when AI writes first drafts? The co-editing model at the third law firm is one answer.
 - [paper/xu-political-bias-llms] Is political bias in LLMs an artifact of measurement or a genuine property of model behavior?
 - [paper/xu-political-bias-llms] How should models balance political neutrality with accuracy on empirically contested topics?
 - [paper/you-function] What institutional forms can sustain Bildung in AI-saturated educational environments?
@@ -1255,6 +1294,7 @@ _Auto-generated open questions. Do not edit._
 - [topic/synthetic-survey-research] **Non-response simulation**: LLMs always respond; real respondents skip questions — synthetic data lacks missing-data structure
 - [topic/synthetic-survey-research] **Longitudinal validity**: can synthetic panels track real opinion change over time?
 - [topic/synthetic-survey-research] **Instrument sensitivity**: LLMs are more sensitive to question wording than human respondents (higher "satisficing")
+- [concept/agency-costs] How well do monitoring, bonding and residual loss translate to AI agents that have no utility of their own but do optimize proxies?
 - [concept/agent-autonomous-task-horizon] What drives the consistent doubling-plus growth in horizon? (Scaling? RLHF improvements? Agent architecture?)
 - [concept/agent-autonomous-task-horizon] Does horizon growth slow as tasks become genuinely open-ended vs. well-specified?
 - [concept/agent-autonomous-task-horizon] At what horizon does full AI R&D automation become feasible — is 100 hours the threshold?
@@ -1318,8 +1358,12 @@ _Auto-generated open questions. Do not edit._
 - [concept/ai-generated-future-self-simulation] Can AI future self interaction substitute for therapeutic intervention in clinical populations?
 - [concept/ai-generated-future-self-simulation] What guardrails prevent unhealthy attachment or unrealistic self-expectations?
 - [concept/ai-generated-future-self-simulation] How does future self simulation interact with cultural variation in future orientation?
+- [concept/ai-know-your-customer] Cross-border interoperability without a global registry.
 - [concept/ai-mathematical-discovery] Can AI prove problems that require genuinely new mathematical concepts?
 - [concept/ai-mathematical-discovery] How to reliably distinguish AI novelty from sophisticated pattern-matching on training data?
+- [concept/ai-mediated-scientific-understanding] Is the human integration step automatable, and would understanding survive its automation?
+- [concept/ai-mediated-scientific-understanding] What happens to a field's stock of understanding when predictions are good enough to be used directly?
+- [concept/ai-mediated-scientific-understanding] Can interpretability methods turn latent features into concepts scientists can work with?
 - [concept/ai-native-research-organization] Benchmarks for institution-level RSI.
 - [concept/ai-native-research-organization] Training curious agents without controllable reward signals.
 - [concept/ai-native-research-organization] Interfaces for many-humans–many-agents collaboration.
@@ -1351,6 +1395,8 @@ _Auto-generated open questions. Do not edit._
 - [concept/ai-training-data-copyright] Is TDM opt-out enforceable in practice (machine-readable reservations respected at scale)?
 - [concept/ai-training-data-copyright] Will courts rule training fair use, infringement, or decline a clean answer — and does either force a licensing regime?
 - [concept/ai-training-data-copyright] How to treat verbatim regurgitation distinctly from learned capability?
+- [concept/ai-value-capture] Which moats survive agentic commerce?
+- [concept/ai-value-capture] How capture changes under supercooperative AI firms.
 - [concept/algorithmic-fidelity] Contamination-corrected fidelity estimation methods.
 - [concept/algorithmic-fidelity] Cross-cultural and cross-linguistic fidelity assessment.
 - [concept/algorithmic-fidelity] Whether fidelity transfers from attitude surveys to other domains (e.g., economic preferences, health behaviors).
@@ -1362,6 +1408,7 @@ _Auto-generated open questions. Do not edit._
 - [concept/asymmetric-understanding] Does the degree of asymmetric understanding scale predictably with model capability, or does it depend more on deployment-specific factors (domain, oversight structure, training data) than on general capability?
 - [concept/asymmetric-understanding] How does asymmetric understanding interact with the "generator-verifier gap" and judgment-failure findings from open-ended-research evaluations (cf. [[ai-agents-conduct-open-ended-ai]]) — is an AI agent that is hard to audit but also imperfect at achieving its own objectives a qualitatively different risk than either failure mode in isolation?
 - [concept/asymmetric-understanding] What institutional design (market segmentation, blunt rules, incomplete-objective alignment) actually closes or contains the gap rather than merely working around it, and can any of these be tested at smaller scale before being adopted system-wide?
+- [concept/attention-scarcity] Do generative AI systems conserve attention (absorb > emit) or exhaust it by producing plausible content to verify?
 - [concept/automated-research-pipeline] How to evaluate novelty and creativity in AI-generated research?
 - [concept/automated-research-pipeline] Can automated pipelines extend beyond ML/computational domains to experimental sciences?
 - [concept/automated-research-pipeline] What is the right level of human oversight?
@@ -1418,6 +1465,9 @@ _Auto-generated open questions. Do not edit._
 - [concept/collective-attention] How should AI governance account for collective attention externalities (not just individual harms)?
 - [concept/collective-attention] Can AI systems be designed to lengthen rather than compress collective attention cycles on complex societal problems?
 - [concept/collective-attention] What is the relationship between collective attention collapse and epistemic polarization?
+- [concept/computational-reliabilism] What reliability evidence is adequate for general-purpose language models with no specified capability envelope?
+- [concept/computational-reliabilism] Can robustness analysis be performed on proprietary systems that users cannot vary?
+- [concept/computational-reliabilism] How should reliability be assessed for multi-agent systems where one model checks another from the same training distribution?
 - [concept/compute-scaling-axis-organizations] Does the compute-for-headcount substitution hold at larger model scales, or does some other bottleneck (data availability, verification throughput, researcher judgment capacity) reassert itself as projects grow?
 - [concept/compute-scaling-axis-organizations] How much of the organizational-scaling effect depends on the quality/experience of whoever directs the agents, and can that judgment itself eventually be partially automated, further lowering the entry bar?
 - [concept/compute-scaling-axis-organizations] What follows for industry concentration if this effect generalizes: does cheaper access to competitive model-building concentrate capability further (toward whoever controls the most compute) or distribute it more broadly (toward whoever has a good idea and modest compute access)?
@@ -1454,6 +1504,11 @@ _Auto-generated open questions. Do not edit._
 - [concept/economically-valuable-task-benchmark] How well does deliverable-quality performance predict actual labor-market and productivity outcomes?
 - [concept/economically-valuable-task-benchmark] Does the (roughly linear) improvement continue, saturate, or accelerate?
 - [concept/economically-valuable-task-benchmark] How much of the human-oversight cost advantage survives real deployment friction?
+- [concept/embedded-evaluators] How to fund and accredit evaluators independently.
+- [concept/embedded-evaluators] How to scale to every frontier lab and to labs in other jurisdictions.
+- [concept/epistemic-opacity] A comprehensive classification of opacity's facets is still missing.
+- [concept/epistemic-opacity] Does opacity or link uncertainty limit understanding from ML models (Sullivan vs. Räz & Beisbart)?
+- [concept/epistemic-opacity] How does opacity interact with non-stationarity, when the opaque system is also silently updated?
 - [concept/exaptation-ai-research] Can the exaptation tax be estimated empirically (e.g., via citation-lag analysis of "sleeping beauty" papers, or via counterfactual simulation of alternative selection regimes)?
 - [concept/exaptation-ai-research] Does the tax apply symmetrically to capability research and to alignment/safety research, or is the "such-that problem" categorically different, as the source paper argues?
 - [concept/exaptation-ai-research] Would portfolio-style evaluation (parallel scoring regimes, protected venues, partial randomization among near-threshold submissions) measurably increase the rate of valuable cross-domain recombination, or merely increase noise?
@@ -1476,6 +1531,8 @@ _Auto-generated open questions. Do not edit._
 - [concept/frontier-ai-compute-governance] How should threshold adjustment mechanisms be designed politically?
 - [concept/frontier-ai-compute-governance] How to internationalize compute governance given US-China chip competition?
 - [concept/frontier-ai-compute-governance] What is the appropriate governance response to distillation (smaller models that inherit frontier capability)?
+- [concept/frontier-pacing] How can maximum achievable acceleration be measured under a pacing regime?
+- [concept/frontier-pacing] Which commitments are verifiable between competitors and between states?
 - [concept/genai-divide-enterprise-learning-gap] Is the learning gap fundamental or an engineering problem (memory, feedback loops, RAG, fine-tuning)?
 - [concept/genai-divide-enterprise-learning-gap] Will the 95% cross the divide as tooling matures, or is the divide durable?
 - [concept/genai-divide-enterprise-learning-gap] How much of the shadow AI economy converts into organizational value?
@@ -1586,10 +1643,13 @@ _Auto-generated open questions. Do not edit._
 - [concept/mobility-network-epidemic-simulation] Multi-pathogen extensions (influenza, respiratory viruses)
 - [concept/mobility-network-epidemic-simulation] Integration with socioeconomic intervention data (e.g., stimulus payments reducing mobility pressure)
 - [concept/mobility-network-epidemic-simulation] Privacy-preserving alternatives to commercial mobility data
+- [concept/model-risk-management] How should effective challenge and outcomes analysis work for generative and agentic AI?
+- [concept/model-risk-management] How should correlated risk from shared foundation models across institutions be assessed?
 - [concept/multi-agent-scaling-laws] Develop "multi-agent scaling laws": how (much) does intelligence improve with more instances, and does the law depend on organisation form or task complexity?
 - [concept/multi-agent-scaling-laws] For which task classes do collectives become more capable than any individual agent, and for which does multi-agent scaling fail (efficiently)?
 - [concept/multi-agent-scaling-laws] When does increasing agent population beat making individual models larger, per unit compute?
 - [concept/multi-agent-scaling-laws] How to steer A(G)I groups (explicitly, or via mechanism design for markets) and ensure epistemic resilience in asymmetric human-ASI collectives?
+- [concept/multitask-incentive-problem] What does a formal multitask analysis of AI training look like, where verifiable rewards cover only part of the desired behavior?
 - [concept/mutually-assured-compute-destruction] Would either the US or China realistically accept building strategically vital compute infrastructure on grounds structured to be destroyed by the rival, given the sunk-cost and sovereignty implications?
 - [concept/mutually-assured-compute-destruction] How does MACD interact with the compute-declaration and inference-only-verification mechanisms proposed alongside it — does the deterrence layer reduce or increase the burden on the verification layer?
 - [concept/mutually-assured-compute-destruction] What happens to MACD's stability if compute becomes decentralized/distributed (e.g., large-scale federated or decoupled training across many smaller sites) rather than concentrated in a few large datacenters the mechanism assumes?
@@ -1636,12 +1696,16 @@ _Auto-generated open questions. Do not edit._
 - [concept/public-equity-ai] What governance vehicle can hold public equity at scale without capture?
 - [concept/public-equity-ai] Does public ownership co-opt citizens into tolerating harmful AI uses?
 - [concept/public-equity-ai] How to reconcile national AI dividends with global data provenance.
+- [concept/quadruple-deception] When does attributing capacity (D2) stop being deception as AI capabilities rise?
+- [concept/quadruple-deception] How to make trustworthiness legible at scale.
 - [concept/research-taste-bottleneck] Is research taste a genuine ceiling that scaling cannot cross, or a capability AI acquires on the usual curve?
 - [concept/research-taste-bottleneck] Once taste is automated, what binds next — compute/energy supply, verification, or organizational adaptation?
 - [concept/research-taste-bottleneck] Can taste be evaluated with a benchmark rather than inferred from next-step comparisons?
 - [concept/returns-research-effort] A combined measure of software quality that weights inference- and training-efficiency gains appropriately.
 - [concept/returns-research-effort] Data on how frontier companies split R&D spending across human researchers, experiment compute and AI labour, which is needed to estimate r inside labs.
 - [concept/returns-research-effort] Whether parallel AI researchers face stronger duplication penalties than humans (bounded parallelizability).
+- [concept/rsi-speed-limit] The right length of the wait as AI R&D automation grows.
+- [concept/rsi-speed-limit] Whether a speed limit is verifiable between rival states.
 - [concept/scaling-law-data-compensation] How to audit or verify reported mixture weights against firm incentives to understate the data share.
 - [concept/scaling-law-data-compensation] Intra-source attribution: identifying and paying individual creators within a category (a specific outlet or article, not just "news").
 - [concept/scaling-law-data-compensation] Whether equity-with-control-rights for data creators improves or fragments model governance.
@@ -1695,9 +1759,12 @@ _Auto-generated open questions. Do not edit._
 - [concept/task-crossover] Do import-dominant and export-dominant occupations face systematically different labor-market pressure?
 - [concept/task-crossover] Does crossover recompose into genuinely new occupations, and how early is that detectable?
 - [concept/task-crossover] Official statistics are built on existing job descriptions. If crossover persists, how far do those measures drift from how work is actually organized, and how should the taxonomies be updated?
+- [concept/task-verifiability] Is problem selection (choosing research questions) a true exception?
+- [concept/task-verifiability] Does reward hacking grow as verifiability falls?
 - [concept/the-artificial-state] Does the recurring computopia/automated-state predictive pattern actually explain anything about which outcome occurs, or does it only describe that the same forecasts get made regardless of outcome?
 - [concept/the-artificial-state] Which specific, contingent policy choices in the current AI era would be the analogues of the 1990s deregulatory hinge points this concept's originating account identifies, and are they still reversible?
 - [concept/the-artificial-state] Can the "failure of liberal democracy to limit corporate power" thesis be tested against cases where democratic institutions did successfully constrain a computing technology's political trajectory, as a comparison class?
+- [concept/three-lines-model] How do the three lines apply when AI agents occupy several lines?
 - [concept/total-research-transparency] Can a transparency regime be verified with high enough confidence to make its deterrence value real, given the founding proposal's own acknowledged tracing gap?
 - [concept/total-research-transparency] Does full research transparency meaningfully reduce race dynamics in practice, or does it primarily just relocate secrecy to the boundary between "research" and other declared-exempt categories (deployment, applications, downstream engineering)?
 - [concept/total-research-transparency] How does the principle interact with dual-use research concerns — could full disclosure of frontier training methods itself increase proliferation risk by handing capability-relevant detail to less safety-conscious actors?

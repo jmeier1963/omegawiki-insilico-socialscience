@@ -12,7 +12,7 @@ s2_id: ""
 keywords: [epistemic opacity, deep learning, scientific discovery, instruments, justification vs discovery, philosophy of AI]
 domain: "general"
 code_url: ""
-cited_by: []
+cited_by: [epistemology-artificial-intelligence]
 ---
 
 ## Problem
@@ -60,3 +60,4 @@ An important philosophical reframing. The instrument analogy is the key move: we
 - [[beisbart-opacity-computer-simulations]]
 - [[humphreys-extending-ourselves]]
 - [[messeri-crockett-ai-illusions-understanding]]
+- [[epistemic-opacity]]

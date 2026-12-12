@@ -12,7 +12,7 @@ s2_id: ""
 keywords: [computer simulation, novelty, epistemic opacity, computational tractability, Paul Humphreys, Synthese]
 domain: "general"
 code_url: ""
-cited_by: []
+cited_by: [epistemology-artificial-intelligence]
 ---
 
 ## Problem
@@ -58,3 +58,4 @@ The foundational paper for treating computer simulation as methodologically nove
 - [[duede-deep-learning-opacity]]
 - [[duran-formanek-computational-reliabilism]]
 - [[hempel-aspects-scientific-explanation]]
+- [[epistemic-opacity]]
