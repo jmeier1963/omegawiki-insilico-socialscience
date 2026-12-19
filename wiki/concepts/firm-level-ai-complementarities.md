@@ -4,10 +4,10 @@ aliases: ["AI complementarities", "complementary investments AI", "reorganizing 
 tags: [ai-firm-performance, complementarities, general-purpose-technology, productivity-paradox, organizational-economics]
 maturity: emerging
 definition: "The proposition that AI's task-level productivity gains aggregate to firm-level performance only when complementary activities in a firm's production process are reorganized around AI, so that gains in tightly coupled activities reinforce rather than dissipate at unchanged bottlenecks."
-key_papers: [mapping-ai-into-production-field-experiment, genai-divide-state-ai-business-2025, rethinking-organisation-when-knowledge-no-longer, cybernetic-teammate-field-experiment-generative-ai, effects-generative-ai-high-skilled-work, organizing-intelligence, state-ai-assisted-software-development-2025, business-value-disruption-ai, working-ai]
+key_papers: [mapping-ai-into-production-field-experiment, genai-divide-state-ai-business-2025, rethinking-organisation-when-knowledge-no-longer, cybernetic-teammate-field-experiment-generative-ai, effects-generative-ai-high-skilled-work, organizing-intelligence, state-ai-assisted-software-development-2025, business-value-disruption-ai, working-ai, ai-use-accelerating-so-gap-between]
 first_introduced: "2026"
-date_updated: 2026-06-26
-related_concepts: [mapping-problem, marginal-returns-to-intelligence, ai-value-capture]
+date_updated: 2026-12-19
+related_concepts: [mapping-problem, marginal-returns-to-intelligence, ai-value-capture, frontier-firm-ai-usage-gap]
 ---
 
 ## Definition
@@ -47,6 +47,7 @@ AI to earlier general-purpose-technology adoption dynamics.
 - [[mapping-ai-into-production-field-experiment]] — provides causal evidence that AI's task-level gains
   aggregate to firm performance and that upper-tail concentration is consistent with complementarities
   amplifying returns.
+- [[ai-use-accelerating-so-gap-between]]: frontier-vs-typical usage gap widened from 4.9× to 8.1× in six months, consistent with complementarity-driven divergence.
 
 ## My understanding
 

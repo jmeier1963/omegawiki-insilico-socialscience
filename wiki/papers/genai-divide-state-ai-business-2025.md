@@ -58,3 +58,4 @@ The useful, contrarian claim is that the binding constraint is *learning*, not i
 - [[ai-adoption-pressure-corporate-organizations]]
 - [[ai-native-firms]]
 - [[working-ai]]
+- same_problem_as: [[ai-use-accelerating-so-gap-between]]

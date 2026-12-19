@@ -3,9 +3,9 @@ title: "Software Intelligence Explosion"
 aliases: ["SIE", "intelligence explosion", "recursive self-improvement", "ASARA feedback loop", "AI R&D automation explosion", "AI software feedback loop"]
 tags: [intelligence-explosion, ai-rnd-automation, feedback-loops, agi, ai-safety, software-progress]
 maturity: emerging
-key_papers: [living-within-experiment-inherent-labs-manifesto, will-ai-automation-cause-software-intelligence, modeling-geopolitics-ai-development, explore-future-retreat-present-2026-cosmos, from-agi-to-asi, first-steps-toward-automated-ai-research, if-you-thought-global-financial-crisis, when-ai-builds-itself, measuring-ai-ability-complete-long-software, artificial-intelligence-index-report-2025-stanford, deepseek-view-china, ai-agents-conduct-open-ended-ai, ai-2040-plan-deal, what-will-left-us-work, recursive-synthetic-improvement, research-acceleration-view-inside-openai, alien-mind, pretraining-progress-mostly-coming-data, data-bottlenecks-won-prevent-intelligence-explosion, strategy-secure-geopolitical-advantage-uncertain-path, what-if-automating-ai-triggers-intelligence, dusting-off-tweet-april-llm-capability, pretraining-scale-without-pretraining-team, math-terence-tao-caltech-talk-proof, december-2026-ai-risk-update, avalanche-hit-math-coming-ai-development, must-pace-frontier, must-pace-frontier-part, quickly-there-no-time, unverifiable-tasks-won-stop-ai-progress]
+key_papers: [living-within-experiment-inherent-labs-manifesto, will-ai-automation-cause-software-intelligence, modeling-geopolitics-ai-development, explore-future-retreat-present-2026-cosmos, from-agi-to-asi, first-steps-toward-automated-ai-research, if-you-thought-global-financial-crisis, when-ai-builds-itself, measuring-ai-ability-complete-long-software, artificial-intelligence-index-report-2025-stanford, deepseek-view-china, ai-agents-conduct-open-ended-ai, ai-2040-plan-deal, what-will-left-us-work, recursive-synthetic-improvement, research-acceleration-view-inside-openai, alien-mind, pretraining-progress-mostly-coming-data, data-bottlenecks-won-prevent-intelligence-explosion, strategy-secure-geopolitical-advantage-uncertain-path, what-if-automating-ai-triggers-intelligence, dusting-off-tweet-april-llm-capability, pretraining-scale-without-pretraining-team, math-terence-tao-caltech-talk-proof, december-2026-ai-risk-update, avalanche-hit-math-coming-ai-development, must-pace-frontier, must-pace-frontier-part, quickly-there-no-time, unverifiable-tasks-won-stop-ai-progress, evidence-scaling-agents-anthropic]
 first_introduced: "2025"
-date_updated: 2026-10-04
+date_updated: 2026-12-19
 related_concepts: [automated-research-pipeline, gradual-disempowerment, agi-asi-transition, multi-agent-scaling-laws, returns-research-effort, frontier-pacing, rsi-speed-limit, task-verifiability]
 ---
 
@@ -53,3 +53,4 @@ Let C(t) = AI capability at time t. SIE condition: dC/dt ∝ C(t)^r where r > 1 
 - [[must-pace-frontier-part]]
 - [[quickly-there-no-time]]
 - [[unverifiable-tasks-won-stop-ai-progress]]
+- [[evidence-scaling-agents-anthropic]]: two AI R&D feedback loops (model → next model; agent teams improving their own software); Claude led 26% of Anthropic AI R&D by August 2026.

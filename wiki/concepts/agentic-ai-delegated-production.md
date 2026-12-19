@@ -4,9 +4,9 @@ aliases: ["shift from consultation to delegation", "delegated production", "aski
 tags: [agentic-ai, labor-market, ai-economics, human-ai-collaboration, ai-adoption, ai-and-society]
 maturity: emerging
 definition: "The use of agentic AI to delegate and carry out concrete units of work (production) rather than to retrieve information or advice (consultation), making delegation, supervision, and coordination the central margins of value."
-key_papers: [shift-agentic-ai-evidence-codex, applied-ai-most-impactful-agentic-enterprise]
+key_papers: [shift-agentic-ai-evidence-codex, applied-ai-most-impactful-agentic-enterprise, ai-use-accelerating-so-gap-between]
 first_introduced: "The Shift to Agentic AI: Evidence from Codex (2026)"
-date_updated: 2026-06-26
+date_updated: 2026-12-19
 related_concepts: [human-ai-division-labor-agentic-work, agentic-enterprise-operations]
 parent_topic: ""
 ---

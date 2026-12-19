@@ -4,7 +4,7 @@ affiliation: "OpenAI"
 research_areas: [ai-safety, cybersecurity, containment, frontier-model-development, agentic-ai]
 homepage: "https://openai.com"
 scholar: ""
-date_updated: "2026-11-02"
+date_updated: 2026-12-19
 type:
   kind: organization
 ---
@@ -18,6 +18,7 @@ type:
 ## Recent work
 
 - [[securing-frontier-model-training-environment]] — discloses hardening frontier-model training containment after a September 2026 incident, including a high-compute red-teaming campaign that found real CVEs and a novel cross-sandbox cache-timing covert channel between isolated agents.
+- [[ai-use-accelerating-so-gap-between]]: Economic Research post: agentic products reach 76% of enterprise output tokens; frontier-vs-typical firm gap widens from 4.9× to 8.1× (May–Nov 2026).
 
 ## My notes
 

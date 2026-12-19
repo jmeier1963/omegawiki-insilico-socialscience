@@ -146,6 +146,9 @@ _Auto-generated open questions. Do not edit._
 - [paper/ai-transformation-social-science-research] How should social scientists distinguish valid population simulation from bias artifacts?
 - [paper/ai-transformation-social-science-research] Can open-source models achieve the quality needed for hypothesis generation in social science?
 - [paper/ai-transformation-social-science-research] Does fine-tuning for safety systematically degrade simulation validity, and by how much?
+- [paper/ai-use-accelerating-so-gap-between] Does the widening token-intensity gap translate into a widening productivity or profit gap between firms, or does it stay a gap in intermediate output?
+- [paper/ai-use-accelerating-so-gap-between] What drives frontier status: complementary organizational investments ([[firm-level-ai-complementarities]]), workforce composition, or leadership? Is the gap persistent at the firm level, or do firms churn in and out of the top decile?
+- [paper/ai-use-accelerating-so-gap-between] Why do business, administrative and legal occupations lag in agentic use: task structure, tool fit, or verification and liability constraints?
 - [paper/ai-will-transform-character-warfare] Can military AI governance frameworks keep pace with capability development?
 - [paper/ai-will-transform-character-warfare] How to maintain meaningful human control over AI-enabled weapons?
 - [paper/ai-wont-make-legal-services-cheaper] Which regulatory reforms (if any) would let AI lower cost-per-outcome rather than cost-per-task?
@@ -479,6 +482,10 @@ _Auto-generated open questions. Do not edit._
 - [paper/evaluating-use-large-language-models-synthetic] Are there survey item types where order-dependence effects are negligible enough to safely ignore?
 - [paper/evaluating-use-large-language-models-synthetic] Can subgroup calibration be automated or standardized across LLM social science studies?
 - [paper/evaluating-use-large-language-models-synthetic] Does the quasi-predictive interpolation framing extend to multi-agent LLM simulations?
+- [paper/evidence-scaling-agents-anthropic] Which task properties predict λ ex ante (decomposability, verification cost, shared-resource bottlenecks), and can λ be pushed up by agents building their own coordination tooling, such as the shared lemma queue?
+- [paper/evidence-scaling-agents-anthropic] How do the two AI R&D feedback loops interact: better models training the next model, and agent teams improving their own software? Does team scaling compound with model scaling?
+- [paper/evidence-scaling-agents-anthropic] Can oversight scale with team size without degrading into the 61,435-permission bureaucracy or excessive caution? What share of compute should go to self-checking?
+- [paper/evidence-scaling-agents-anthropic] Do these internal frontier patterns diffuse to scientific labs and firms outside AI developers, and on what timescale?
 - [paper/explore-future-retreat-present-2026-cosmos] What specific governance structures best support "exploring the future" vs defensive reactive regulation?
 - [paper/explore-future-retreat-present-2026-cosmos] How should the predicted RSI timeline affect current AI policy design?
 - [paper/explore-future-retreat-present-2026-cosmos] Can the "bottled expertise" model (personal seed → AI amplification) be generalized to societal-scale knowledge management?
@@ -1531,6 +1538,9 @@ _Auto-generated open questions. Do not edit._
 - [concept/frontier-ai-compute-governance] How should threshold adjustment mechanisms be designed politically?
 - [concept/frontier-ai-compute-governance] How to internationalize compute governance given US-China chip competition?
 - [concept/frontier-ai-compute-governance] What is the appropriate governance response to distillation (smaller models that inherit frontier capability)?
+- [concept/frontier-firm-ai-usage-gap] Does the usage gap map onto productivity, profit or market-share gaps?
+- [concept/frontier-firm-ai-usage-gap] Is frontier status persistent at the firm level, and what predicts entry into the frontier?
+- [concept/frontier-firm-ai-usage-gap] Does the gap eventually close as tooling becomes standardized, as in classic S-curve diffusion, or keep widening?
 - [concept/frontier-pacing] How can maximum achievable acceleration be measured under a pacing regime?
 - [concept/frontier-pacing] Which commitments are verifiable between competitors and between states?
 - [concept/genai-divide-enterprise-learning-gap] Is the learning gap fundamental or an engineering problem (memory, feedback loops, RAG, fine-tuning)?
@@ -1761,6 +1771,9 @@ _Auto-generated open questions. Do not edit._
 - [concept/task-crossover] Official statistics are built on existing job descriptions. If crossover persists, how far do those measures drift from how work is actually organized, and how should the taxonomies be updated?
 - [concept/task-verifiability] Is problem selection (choosing research questions) a true exception?
 - [concept/task-verifiability] Does reward hacking grow as verifiability falls?
+- [concept/team-scaling-factor] Predicting λ ex ante from task structure (decomposability, verification cost, shared resources).
+- [concept/team-scaling-factor] Whether agent teams can raise their own λ by building coordination infrastructure (e.g. shared work queues).
+- [concept/team-scaling-factor] How team scaling composes with model scaling and with oversight overhead (self- and peer-checking consumed ≈a third of output tokens in Anthropic's fleet).
 - [concept/the-artificial-state] Does the recurring computopia/automated-state predictive pattern actually explain anything about which outcome occurs, or does it only describe that the same forecasts get made regardless of outcome?
 - [concept/the-artificial-state] Which specific, contingent policy choices in the current AI era would be the analogues of the 1990s deregulatory hinge points this concept's originating account identifies, and are they still reversible?
 - [concept/the-artificial-state] Can the "failure of liberal democracy to limit corporate power" thesis be tested against cases where democratic institutions did successfully constrain a computing technology's political trajectory, as a comparison class?

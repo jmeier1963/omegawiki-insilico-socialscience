@@ -6,7 +6,7 @@ sota_updated: 2026-04-23
 key_venues: [Nature, EMNLP, NeurIPS, ICML, Science]
 related_topics: [multi-agent-social-simulation, llm-human-simulacra]
 key_people: []
-key_papers: [artificial-intelligence-tools-expand-scientists-impact, ai-agents-conduct-open-ended-ai, ten-advances-mathematics-theoretical-computer-science, agentic-economies-autonomous-scientific-discovery, theophyseval-assessing-ai-agents-autonomous-theoretical, math-terence-tao-caltech-talk-proof, epistemology-artificial-intelligence]
+key_papers: [artificial-intelligence-tools-expand-scientists-impact, ai-agents-conduct-open-ended-ai, ten-advances-mathematics-theoretical-computer-science, agentic-economies-autonomous-scientific-discovery, theophyseval-assessing-ai-agents-autonomous-theoretical, math-terence-tao-caltech-talk-proof, epistemology-artificial-intelligence, evidence-scaling-agents-anthropic]
 ---
 
 ## Overview
@@ -38,6 +38,7 @@ A key distinction is between **narrow AI tools** (models trained on domain-speci
 - [[theophyseval-assessing-ai-agents-autonomous-theoretical]] — 19-institution consortium (2026): 50-problem benchmark finds frontier agents reach 98% accuracy on expert-level theoretical physics calculation, largely via literature memorization, despite no agent-led research breakthroughs in the field
 - [[math-terence-tao-caltech-talk-proof]] — Terence Tao (2026): argues AI is driving mathematics from an era of proof scarcity to one of proof abundance, requiring the field to decenter problem-solving as its primary goal
 - [[epistemology-artificial-intelligence]] — Beisbart (SEP, 2026): first systematic survey of the epistemology of AI; opacity as graded and multi-dimensional, justification of learned-model results by track record rather than verification, limits of epistemic trust, and understanding as dependent on human integration work
+- [[evidence-scaling-agents-anthropic]]: Anthropic Institute (2026). Agent teams as a scaling axis for research: team scaling factor λ = 0.38–0.91 across 14 tests; 100-agent teams halve time-to-result in antibody design; open-ended research shows λ ≈ 1.
 
 ## SOTA tracker
 

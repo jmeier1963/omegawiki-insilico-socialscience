@@ -3,12 +3,12 @@ name: "Privacy-Preserving Usage Telemetry Classification"
 slug: privacy-preserving-usage-telemetry-classification
 type: data
 tags: [ai-economics, ai-adoption, telemetry, classification, privacy, agentic-ai, measurement]
-source_papers: [shift-agentic-ai-evidence-codex, google-ai-economy-atlas-v1-mapping, work-frontier-how-ai-expanding-what]
+source_papers: [shift-agentic-ai-evidence-codex, google-ai-economy-atlas-v1-mapping, work-frontier-how-ai-expanding-what, evidence-scaling-agents-anthropic]
 parent_methods: []
 child_methods: []
 realizes_concepts: [agentic-ai-delegated-production, ai-adoption-depth-breadth-gap, task-crossover]
 code_repo: ""
-date_updated: 2026-06-26
+date_updated: 2026-12-19
 ---
 
 ## Problem setting
@@ -27,6 +27,7 @@ Automated LLM/classifier passes run over raw interaction logs and emit only aggr
 4. **Role/seniority measures** — cleaned job-title groups, seniority, and manager status for firms with high-quality title coverage; direct internal job-function metadata for OpenAI workers.
 5. **Behavioral margins** — compute output-token share (Codex vs ChatGPT), turn concurrency (overlapping cross-thread turns >30s), cumulative daily active runtime, and skill/plugin invocation by source.
 6. **Validation** — sanity-check persona labels against HR titles (>90% engineers→Developer; >90% sales→General Knowledge Worker); validate the complexity classifier against held-out metrics.
+- **Variant (Anthropic agent fleet, 2026):** about 20,000 sampled agent sessions a month are rated by Claude Sonnet 5.5 for estimated human time (median of 5 estimates, 15 for >8 h work), difficulty (trivial to open-ended) and success; the same pass labels inter-agent disputes by topic and resolution ([[evidence-scaling-agents-anthropic]]).
 
 ## Assumptions
 

@@ -4,10 +4,10 @@ aliases: ["concurrent agent management", "managing teams of agents", "parallel d
 tags: [agentic-ai, agentic-coding, human-ai-collaboration, multi-agent, ai-and-society]
 maturity: emerging
 definition: "A workflow in which a single human oversees, delegates to, monitors, and coordinates multiple agents running concurrently — shifting the human role from performing work to supervising parallel streams of delegated work."
-key_papers: [shift-agentic-ai-evidence-codex, how-built-multi-agent-research-system, how-employment-changing-anthropic]
+key_papers: [shift-agentic-ai-evidence-codex, how-built-multi-agent-research-system, how-employment-changing-anthropic, evidence-scaling-agents-anthropic]
 first_introduced: "The Shift to Agentic AI: Evidence from Codex (2026)"
-date_updated: 2026-06-26
-related_concepts: [agentic-ai-delegated-production, coding-agent-as-a-tool]
+date_updated: 2026-12-19
+related_concepts: [agentic-ai-delegated-production, coding-agent-as-a-tool, team-scaling-factor]
 parent_topic: ""
 ---
 

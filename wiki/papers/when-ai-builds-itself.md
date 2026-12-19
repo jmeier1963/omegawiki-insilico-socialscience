@@ -73,3 +73,4 @@ The value here is the *internal* data: benchmark saturation is public, but ">80%
 - [[pretraining-scale-without-pretraining-team]] — compares: both are self-reported, agentic-AI-accelerated AI-development telemetry, from a frontier lab and a small company respectively, at very different organizational scales.
 - [[securing-frontier-model-training-environment]] — compares: both are first-party frontier-lab disclosures about securing and accelerating internal AI R&D infrastructure, from Anthropic and OpenAI respectively.
 - [[december-2026-ai-risk-update]]
+- [[evidence-scaling-agents-anthropic]] (builds on this: agent-team follow-up report)

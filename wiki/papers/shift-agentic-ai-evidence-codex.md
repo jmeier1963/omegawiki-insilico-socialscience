@@ -73,3 +73,5 @@ The most valuable thing here is the OpenAI-internal series as a *frictionless fr
 - same_problem_as: [[google-ai-economy-atlas-v1-mapping]]
 
 Authors: [[drew-johnston]], [[david-holtz]], [[prasanna-tambe]], [[aaron-chatterji]] (plus Alex Martin Richmond and Christopher Ong, OpenAI).
+- same_problem_as: [[evidence-scaling-agents-anthropic]]
+- same_problem_as: [[ai-use-accelerating-so-gap-between]]

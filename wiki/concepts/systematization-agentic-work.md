@@ -4,9 +4,9 @@ aliases: ["reusable agent workflows", "skills and plugins", "workflow codificati
 tags: [agentic-ai, agentic-coding, human-ai-collaboration, ai-adoption, knowledge-work, ai-and-society]
 maturity: emerging
 definition: "The shift from ad hoc, one-off agent interactions to reusable, codified workflow infrastructure — skills and plugins that package instructions, software, and tool integrations so similar work can be delegated repeatedly."
-key_papers: [shift-agentic-ai-evidence-codex]
+key_papers: [shift-agentic-ai-evidence-codex, ai-use-accelerating-so-gap-between]
 first_introduced: "The Shift to Agentic AI: Evidence from Codex (2026)"
-date_updated: 2026-06-26
+date_updated: 2026-12-19
 related_concepts: [agentic-ai-delegated-production, agentic-enterprise-operations]
 parent_topic: ""
 ---

@@ -201,6 +201,10 @@ papers:
     title: "AI and the transformation of social science research"
     tags: [silicon-sampling, social-science, llm-simulation, algorithmic-fidelity, research-methods, ai-ethics]
     importance: 4
+  - slug: ai-use-accelerating-so-gap-between
+    title: "AI use is accelerating. So is the gap between companies."
+    tags: [enterprise-ai, ai-adoption, agentic-ai, frontier-firms, ai-diffusion, organizational-ai, ai-economics]
+    importance: 3
   - slug: ai-will-transform-character-warfare
     title: "AI Will Transform the Character of Warfare"
     tags: [ai-military, autonomous-weapons, warfare, ai-national-security, drone-warfare, instability]
@@ -713,6 +717,10 @@ papers:
     title: "Evaluating the Use of Large Language Models as Synthetic Social Agents in Social Science Research"
     tags: [llm-validity, synthetic-agents, social-science-methodology, epistemology, guardrails, silicon-sampling]
     importance: 2
+  - slug: evidence-scaling-agents-anthropic
+    title: "Evidence from scaling agents at Anthropic"
+    tags: [agentic-ai, multi-agent, agent-teams, ai-rnd-automation, scaling-laws, ai-driven-science, human-ai-collaboration, agent-oversight, ai-adoption]
+    importance: 4
   - slug: explore-future-retreat-present-2026-cosmos
     title: "Explore the Future, or Retreat from the Present — 2026 Cosmos HAI Lab Lecture"
     tags: [ai-progress, software-intelligence-explosion, agi, planning-for-success, ai-society, ai-governance, rsi, anthropic]
@@ -2291,6 +2299,10 @@ concepts:
     title: "Frontier AI Compute Governance"
     tags: [frontier-ai, compute, ai-safety, ai-governance, regulation, scaling-laws]
     maturity: active
+  - slug: frontier-firm-ai-usage-gap
+    title: "Frontier-Firm AI Usage Gap"
+    tags: [enterprise-ai, ai-adoption, ai-diffusion, frontier-firms, organizational-ai, ai-economics]
+    maturity: emerging
   - slug: frontier-pacing
     title: "Frontier Pacing"
     tags: [ai-governance, ai-safety, recursive-self-improvement, responsible-scaling-policy, ai-rnd-automation]
@@ -2631,6 +2643,10 @@ concepts:
     title: "Task Verifiability"
     tags: [reinforcement-learning, ai-progress, generalization, ai-timelines]
     maturity: emerging
+  - slug: team-scaling-factor
+    title: "Team Scaling Factor"
+    tags: [multi-agent, agent-teams, scaling-laws, agentic-ai, ai-rnd-automation, coordination]
+    maturity: emerging
   - slug: the-artificial-state
     title: "The Artificial State"
     tags: [ai-history, democracy, techno-libertarianism, power-concentration, ai-and-society]
@@ -2875,6 +2891,9 @@ people:
   - slug: yong-li
     tags: [social-simulation, llm-agents, urban-computing, multi-agent, computational-social-science]
     affiliation: "Tsinghua University, Department of Electronic Engineering / BNRist"
+  - slug: zhengdong-wang
+    kind: researcher
+    affiliation: "The Anthropic Institute"
 
 ideas:
   - slug: adversarial-misalignment-may-emerge-before-interpretability-can-detect-it-enabling-power-seizure

@@ -60,3 +60,4 @@ This is one of the most empirically rigorous labor-economics studies of AI's org
 - [[genai-divide-enterprise-learning-gap]] — compares: this paper documents a frontier lab's own internal case of converting AI pilots into measured, durable organizational value, a useful positive-case contrast to that concept's broader account of enterprise AI-adoption failure.
 - [[maxim-massenkoff]]
 - [[working-ai]]
+- same_problem_as: [[evidence-scaling-agents-anthropic]]

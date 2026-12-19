@@ -4,10 +4,10 @@ aliases: ["group agency", "collective superintelligence", "AI group agents", "vi
 tags: [multi-agent, group-agency, collective-intelligence, scaling-laws, asi, emergence]
 maturity: emerging
 definition: "The hypothesis that the intelligence of a coordinated collective of AGI agents scales as a function of agent population size, interaction density, and compute — potentially yielding superintelligence as an emergent group property rather than from a single more-capable model."
-key_papers: [from-agi-to-asi, how-built-multi-agent-research-system, mixture-agents-enhances-large-language-model]
+key_papers: [from-agi-to-asi, how-built-multi-agent-research-system, mixture-agents-enhances-large-language-model, evidence-scaling-agents-anthropic]
 first_introduced: "2026"
-date_updated: 2026-06-26
-related_concepts: [agi-asi-transition, societies-of-thought, software-intelligence-explosion]
+date_updated: 2026-12-19
+related_concepts: [agi-asi-transition, societies-of-thought, software-intelligence-explosion, team-scaling-factor]
 ---
 
 ## Definition
@@ -24,6 +24,7 @@ Human general intelligence aggregates into more capable superorganisms (research
 - **Decentralized market coordination** — "virtual agent economies" where local-incentive decisions aggregate into higher-order intelligence via price signals.
 - **Homogeneous vs. heterogeneous collectives** — diversity-via-specialization synergies vs. parallelization-only gains.
 - **Mixed human-AI collectives** — asymmetric-intelligence groups raising steering and epistemic-resilience challenges.
+- **Task-level team scaling** (Anthropic, 2026): measured as the [[team-scaling-factor]] λ in T(N) = W / N^λ. Production-like tests give λ = 0.38–0.91, so returns diminish but stay positive, and the main gain from more agents is time-to-result rather than a higher ceiling.
 
 ## Comparison
 
@@ -59,3 +60,4 @@ The most empirically tractable of the report's four pathways: unlike "true" para
 ## Key papers
 
 - [[from-agi-to-asi]] — Genewein et al. (2026, Google DeepMind); proposes group-agent formation as a pathway to ASI and calls for empirical "multi-agent scaling laws".
+- [[evidence-scaling-agents-anthropic]]: first production-scale task-level measurement: team scaling factor λ = 0.38–0.91 across 14 internal tests; larger teams mainly buy time-to-result.

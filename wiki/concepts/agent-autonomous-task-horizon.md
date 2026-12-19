@@ -3,9 +3,9 @@ title: "Agent Autonomous Task Horizon"
 aliases: ["METR task horizon", "autonomous task duration", "AI time horizon", "METR time horizon plot", "agent task duration benchmark"]
 tags: [agentic-ai, benchmark, capability-measurement, metr, autonomous-agents]
 maturity: emerging
-key_papers: [ai-systems-about-start-building-themselves, when-ai-builds-itself, measuring-ai-ability-complete-long-software, cognitive-abundance-designing-organization-when-intelligence, unverifiable-tasks-won-stop-ai-progress]
+key_papers: [ai-systems-about-start-building-themselves, when-ai-builds-itself, measuring-ai-ability-complete-long-software, cognitive-abundance-designing-organization-when-intelligence, unverifiable-tasks-won-stop-ai-progress, evidence-scaling-agents-anthropic]
 first_introduced: "2023"
-date_updated: 2026-05-05
+date_updated: 2026-12-19
 related_concepts: [automated-research-pipeline, llm-powered-agent-architecture, task-verifiability]
 ---
 
@@ -58,6 +58,7 @@ When assessing whether an AI system can operate autonomously on a task of a give
 ## Key papers
 
 - [[ai-systems-about-start-building-themselves]] — synthesizes METR horizon data from 2022–2026; projects 100-hour horizon by end of 2026
+- [[evidence-scaling-agents-anthropic]]: share of agent output tokens on work estimated at ≥1 person-workweek rose from ≈4% to ≈70% (Mar–Oct 2026).
 
 ## My understanding
 
